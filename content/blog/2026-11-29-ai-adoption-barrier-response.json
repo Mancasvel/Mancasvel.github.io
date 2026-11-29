@@ -1,0 +1,62 @@
+{
+  "id": "ai-adoption-barrier-response",
+  "slug": "ai-adoption-barrier-response",
+  "language": "en",
+  "title": "An AI Adoption Problem Does Not Always Need More Training.",
+  "description": "New ECB analysis identifies skills, privacy and security barriers to workplace AI. Teams should match their response to the obstacle, rather than treating every non-user as a training problem.",
+  "topic": "Intelligent team management and responsible AI adoption",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "readingTime": "5 min read",
+  "heroKicker": "Match the support to the obstacle",
+  "sections": [
+    {
+      "heading": "The same adoption number can contain different problems",
+      "paragraphs": [
+        "On November 27, European Central Bank researchers published an analysis of workplace AI use and consumer expectations. Mobile World Live covered the findings the same day. Drawing on the ECB's Consumer Expectations Survey, both accounts report that 44% of employed euro-area respondents used AI at least weekly in August 2026. This is a newly published analysis of earlier survey evidence, not a survey conducted this weekend.",
+        "The more useful management detail is not the adoption rate. The ECB identifies skills and knowledge gaps, alongside privacy and security concerns, among frequently reported barriers to workplace use. Mobile World Live also highlights these obstacles. Their accounts describe the same research, not independent studies demonstrating which intervention will increase adoption.",
+        "My read: a team should match its response to the obstacle before assigning more training. Someone who does not know how to use an approved assistant needs different support from someone who cannot establish whether a document may be shared with it. Both might appear as non-users, but only one has a straightforward learning problem. That distinction is an operational interpretation, not a management method tested by the ECB."
+      ]
+    },
+    {
+      "heading": "Training cannot supply missing authorization",
+      "paragraphs": [
+        "Consider a hypothetical project coordinator preparing a comparison of supplier proposals. The organization provides an AI assistant, and the coordinator understands how to request a structured comparison. What remains unclear is whether the proposals, which contain confidential commercial information, are permitted in that deployment. This example is not a case reported by the researchers.",
+        "Another demonstration of the assistant would not resolve that uncertainty. The coordinator needs an answer from the responsible policy or security owner about the permitted information and deployment. Until then, choosing not to upload the proposals is not evidence of poor capability. A technically effective prompt cannot authorize the underlying data use.",
+        "Now consider a colleague with an approved, non-sensitive task who does not know how to give the assistant useful instructions or check the result. A short, task-specific learning session may be appropriate. The distinction is not between enthusiastic and reluctant employees. It is between a missing skill and an unresolved condition of use.",
+        "Treating both situations as resistance would misidentify the work required from management. It could also encourage people to resolve ambiguity privately so they can satisfy an adoption expectation. That is a foreseeable risk of a poorly designed rollout, not an outcome established by the cited survey. The safer response is to make unresolved permission visible without asking employees to prove it by exposing the information."
+      ]
+    },
+    {
+      "heading": "Ask about one task, then route the obstacle",
+      "paragraphs": [
+        "Start with a recurring assignment where AI assistance might plausibly help. Ask the person doing it what prevents an approved trial: uncertainty about the method, uncertainty about permitted information, missing access or concern that the result will not be usable. Leave room for an answer outside these categories. The conversation should clarify the work, not force every employee into an adoption pathway.",
+        "If the obstacle is a skill, demonstrate the specific task using approved or fictional material. Include how to inspect the output, not only how to produce it. If the obstacle is a policy question, send a minimal description of the intended use to the authorized owner. Do not copy the confidential document into the question unless that route itself is approved.",
+        "If access is missing, establish whether the supported service is actually available to the role. If usefulness is doubtful, examine a harmless example against the task's requirements. Training, authorization, access and suitability are different decisions. A general workshop may support some of them, but it cannot settle all of them.",
+        "Keep a compact record of the task, the obstacle, the responsible owner and the next appropriate step. Record an unresolved question as unresolved. Avoid collecting personal prompt histories or ranking employees by how readily they agree to experiment. The purpose is to identify what the organization needs to provide, not construct another individual activity score.",
+        "This need not become a large diagnostic program. A few voluntary examples can reveal where the current rollout leaves people without a usable answer. They cannot establish the prevalence of each barrier across the company. Use the examples to route concrete issues, and keep broader claims proportionate to the evidence."
+      ]
+    },
+    {
+      "heading": "Success may be a clear decision not to use the tool",
+      "paragraphs": [
+        "The ECB analysis also cautions against assuming that wider AI use automatically produces productivity gains. Mobile World Live reports the same distinction. That is a useful boundary for a local rollout: resolving an obstacle creates the possibility of appropriate use, not proof that the task will improve.",
+        "After the relevant support is provided, revisit the assignment. Can the employee now make an informed, authorized choice? If the output does not meet the requirement, or the information cannot be used in the approved service, a clear decision to use another method is a legitimate result. Do not redefine every resolved question as a reason to demand more AI activity.",
+        "The lesson is simple: do not prescribe learning before understanding what is missing. Some employees need practice. Others need a policy answer, working access or a credible reason to change methods. Intelligent team management distinguishes those needs and supplies the right response. The goal is not to make non-use disappear from a dashboard. It is to make the choice about using AI informed, supported and appropriate to the work."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "European Central Bank",
+      "title": "AI, jobs and prices: what euro area consumers expect",
+      "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html"
+    },
+    {
+      "publisher": "Mobile World Live",
+      "title": "Skills gap threatens Europe AI productivity gains",
+      "url": "https://www.mobileworldlive.com/europe/skills-gap-threatens-europes-ai-productivity-gains-report-finds/"
+    }
+  ]
+}
