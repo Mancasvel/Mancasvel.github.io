@@ -1,0 +1,72 @@
+{
+  "id": "proactive-ai-urgency-evidence",
+  "slug": "proactive-ai-urgency-evidence",
+  "language": "en",
+  "title": "Relevant Is Not Urgent. Your Proactive AI Needs to Know the Difference.",
+  "description": "AWS Quick's new proactive preview makes urgency classification a workplace design choice. Teams should ask what makes an update time-sensitive before letting relevance become an interruption.",
+  "topic": "Deep focus, attention design and emerging workplace AI",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": "5 min read",
+  "heroKicker": "Ask why the update cannot wait",
+  "sections": [
+    {
+      "heading": "The assistant is beginning to choose the moment",
+      "paragraphs": [
+        "On November 30, AWS announced proactive capabilities for AWS Quick in preview. Its announcement describes an assistant that identifies changes affecting a person's projects and prepares follow-up work without waiting for a prompt. GeekWire's reporting that day also describes the preview, including an assistant that watches for relevant changes and prepares the next piece of work. This is a product announcement, not an independent demonstration of improved concentration or team productivity.",
+        "The specific attention-design detail appears in AWS's preview notice: Quick also decides how urgent an update is. The company gives an example in which new pricing leads to a revised proposal and a phone notification if the work cannot wait, while less urgent work stays in Quick or its Feed. AWS says the system shows its sources and sends nothing without approval. Venture Atlas's November 30 summary repeats these timing and approval details, but identifies itself as AI-assisted coverage of the AWS notice. This corroborates the published description, not the system's performance.",
+        "My read: an assistant that chooses when to notify someone is making a work-priority judgment, not merely summarizing information. Teams should require a reason why an update cannot wait. Relevance explains why information belongs to a project. Urgency explains why the person should stop another task now. Treating those as the same question would give every connected project a claim on immediate attention."
+      ]
+    },
+    {
+      "heading": "A relevant change may have no immediate consequence",
+      "paragraphs": [
+        "Consider a hypothetical account manager preparing a proposal for a customer. A pricing document changes while the manager is working on a different assignment. The update is relevant to the proposal, but its arrival alone does not establish urgency. If the proposal will be reviewed next week, the change may belong in the next planned review. If it is due to be sent shortly and the existing draft would use superseded terms, the situation is different. This is an illustration, not a customer case reported by AWS.",
+        "The distinction rests on the relationship between the change and the next consequential action. A document timestamp tells us when information changed. It does not tell us when someone needs to act. A system may find the right source while lacking the delivery commitment, review schedule or current state of the assignment needed to judge timing.",
+        "Preparation and interruption therefore deserve separate permission. It may be useful for an assistant to draft an update in the background even when no notification is justified. Producing a helpful revision should not automatically earn the system access to the person's immediate attention. This is a proposed design principle, not a capability or configuration option established by the announcement.",
+        "The question to ask an urgent notification is concrete: what would become harder, incorrect or unavailable if this waited until the next agreed review? An answer such as 'new information about your project' establishes relevance. It does not yet establish a reason to interrupt."
+      ]
+    },
+    {
+      "heading": "Give urgency a source, not just a label",
+      "paragraphs": [
+        "Before a local pilot, choose one bounded workflow and describe its genuine time-sensitive conditions. For a proposal, these might include an impending external delivery using outdated terms or a dependency that blocks another agreed action. Use the team's actual commitments rather than inventing a universal definition of urgent. Keep safety-critical or regulated escalation processes under their existing controls.",
+        "For each notification the pilot treats as urgent, ask for the changed source, the affected assignment and the timing requirement. Distinguish an explicit deadline from an inferred one. If a due date is missing, record that absence rather than accepting a confident urgency label as evidence. A source link for the changed document cannot substitute for evidence of the deadline.",
+        "Check what the supported product actually exposes. If administrators cannot inspect or configure the reasoning behind notification timing, do not assume that an instruction will reliably create that control. Ask the provider about the available settings and limitations. Where justified, begin with a non-interruptive review route instead of enabling a broad proactive experience on the strength of its description.",
+        "Discuss examples with the people receiving the updates. Was an immediate response necessary, or would the next scheduled check have been sufficient? Also examine important changes that failed to surface. The aim is to assess both unnecessary interruption and missed time-sensitive work, not reward a system merely for staying quiet.",
+        "Keep this review focused on the assistant's classifications. Do not measure employee responsiveness or collect personal notification histories beyond what an authorized, bounded assessment requires. The management problem is whether the system has a defensible timing rule, not whether people comply quickly with every alert."
+      ]
+    },
+    {
+      "heading": "Evaluate the timing promise separately from the drafting promise",
+      "paragraphs": [
+        "AWS's broader launch account and GeekWire both describe proactive assistance that prepares follow-up work. That can be evaluated against the assignment: is the proposed revision useful and grounded in the relevant material? Whether it should arrive as an interruption is a separate judgment. A good draft can be delivered at the wrong moment.",
+        "The cited sources do not establish how accurately Quick distinguishes urgent from non-urgent work, how often it interrupts unnecessarily or whether its preview improves focus. A local review would answer narrower questions about particular assignments, not validate the product for every role.",
+        "The useful lesson is not to reject proactive assistance. It is to preserve the distinction between knowing that something changed and knowing that someone must act now. Let the assistant prepare where that is authorized and useful. Let an interruption depend on a credible timing requirement. Otherwise, a tool intended to stop constant checking may simply become another voice insisting that the latest update is the most important work."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Amazon Web Services",
+      "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/"
+    },
+    {
+      "publisher": "GeekWire",
+      "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets",
+      "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
+    },
+    {
+      "publisher": "About Amazon",
+      "title": "AWS Quick's new AI-native productivity tools transform how work gets done",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    },
+    {
+      "publisher": "Venture Atlas",
+      "title": "AWS Quick can draft follow-ups without a new prompt",
+      "url": "https://www.ventureatlas.org/news/2026-11-30-aws-quick-proactive"
+    }
+  ]
+}
