@@ -1,0 +1,63 @@
+{
+  "id": "ai-agreement-evidence-overlap",
+  "slug": "ai-agreement-evidence-overlap",
+  "language": "en",
+  "title": "Your AI Agrees. Did It Bring Any New Evidence?",
+  "description": "MIT's new account of human-AI research highlights evidence overlap. For teams, an agreeing assistant should not count as a second opinion unless its contribution is understood.",
+  "topic": "Human-in-the-loop AI and decision visibility",
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "readingTime": "5 min read",
+  "heroKicker": "Two answers are not necessarily two information sources",
+  "sections": [
+    {
+      "heading": "Agreement can repeat the evidence rather than strengthen it",
+      "paragraphs": [
+        "On November 30, MIT News described a research framework examining when AI assistance helps or harms human decision-making. The underlying paper, AI-Assisted Classification under Correlation Neglect and Trust, was posted to arXiv earlier in November. The timely development is the university's new account, not a study conducted this week or a workplace product launch.",
+        "Both the paper and MIT's account distinguish an assistant's capability from the overlap between its information and the human's. They describe correlation neglect: treating shared evidence as though it were independent. In the framework, a person can become more convinced by an agreeing AI without receiving enough genuinely new information to justify that confidence.",
+        "This is not a claim that AI agreement is always worthless. The research also considers trust, including situations where people give useful AI information too little weight. Its central distinction is more precise: the quality of collaboration depends on what each participant contributes and how those contributions are combined, not simply on the strength of the model.",
+        "My read: before calling an AI response a second opinion, ask what it adds to the first one. That is a proposed workplace practice inspired by the research, not an intervention the researchers validated in ordinary team meetings. An additional answer and an additional information source are different things."
+      ]
+    },
+    {
+      "heading": "A polished confirmation can hide a shared premise",
+      "paragraphs": [
+        "Consider a hypothetical team deciding whether a project is ready for an internal launch. The project lead believes it is ready because a planning document marks the essential work complete. An assistant reads that same document and recommends proceeding. This example is illustrative, not a case documented by MIT.",
+        "The assistant may have summarized the document accurately. It may have made the decision easier to discuss. But its agreement does not independently establish that the work is complete. If the document contains an outdated status, both recommendations can inherit the same problem. Counting them as separate confirmations would overstate what has been checked.",
+        "Now suppose an authorized reviewer consults the actual acceptance record and finds an unresolved requirement. That record contributes something different: evidence about completion rather than another interpretation of the planning document. The relevant distinction is not human versus machine. It is which information supports the conclusion.",
+        "Nor does asking the assistant to disagree solve this automatically. A contrary answer can still be built from the same limited material, or introduce unsupported objections. Useful scrutiny asks what could establish or undermine the premise. It does not reward disagreement for its own sake."
+      ]
+    },
+    {
+      "heading": "Make the added contribution visible in the decision brief",
+      "paragraphs": [
+        "For one bounded, low-stakes decision, write a short initial view before seeking AI assistance. Name the conclusion, its main supporting information and the unresolved question. This is not a demand for a long personal reasoning transcript. A few explicit premises are enough to show what the decision currently rests on.",
+        "Give the assistant a defined assignment: identify relevant information missing from the brief, distinguish supplied material from newly retrieved sources, and flag claims it cannot verify. Use only authorized information and supported retrieval tools. An instruction to find new evidence does not create access, guarantee accurate sourcing or authorize disclosure.",
+        "When reviewing the response, separate three contributions: restatement, additional evidence and interpretation. Restatement can improve clarity without adding support. A newly linked record may add support, but only after checking that it actually addresses the claim. Interpretation can suggest a useful implication while remaining an inference rather than a reported fact.",
+        "Trace important claims back to their underlying records. Two links describing the same announcement are not necessarily independent evidence. Two assistants drawing on the same document should not automatically become two checks. Different wording, interfaces or model names do not establish different informational foundations.",
+        "Keep the decision brief small. Record what changed in the conclusion and which checked information justified the change. If the response added no relevant evidence, say so without treating the interaction as a failure. A clearer explanation can be useful. It simply should not receive the evidential weight of a separate verification."
+      ]
+    },
+    {
+      "heading": "Calibrate confidence, not enthusiasm",
+      "paragraphs": [
+        "The paper examines its framework using ChatBench, a controlled multiple-choice setting involving math, physics and moral reasoning. MIT's account describes that case study too. These sources do not demonstrate that the proposed decision brief improves project delivery, nor that their model transfers unchanged to complex workplace judgments.",
+        "The authors explicitly caution against relying too heavily on a simplified model in consequential domains. Their analysis is not a license to remove human oversight from hiring, legal or other sensitive decisions. It is a reason to examine how assistance is used, with appropriate domain-specific validation.",
+        "The practical lesson is narrower and useful: do not increase confidence merely because an assistant reaches the same conclusion. Ask whether it supplied relevant information you lacked, exposed a weak premise or only expressed the existing view more fluently. Better human-AI collaboration should make the basis for a decision easier to inspect, not make agreement look like verification."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "MIT News",
+      "title": "A new model helps AI and humans team up effectively",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+    },
+    {
+      "publisher": "MIT and Northwestern researchers, via arXiv",
+      "title": "AI-Assisted Classification under Correlation Neglect and Trust",
+      "url": "https://arxiv.org/html/2611.05870v1"
+    }
+  ]
+}
