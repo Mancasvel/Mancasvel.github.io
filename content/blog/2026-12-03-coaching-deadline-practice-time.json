@@ -1,0 +1,61 @@
+{
+  "id": "coaching-deadline-practice-time",
+  "slug": "coaching-deadline-practice-time",
+  "language": "en",
+  "title": "A Coaching Deadline Should Include Time to Practice.",
+  "description": "New coverage of Centrical's coaching analysis links due dates with stronger follow-through. The management lesson is to schedule the practice and feedback, not merely the deadline.",
+  "topic": "Intelligent team management and learning workflow design",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": "5 min read",
+  "heroKicker": "Make the learning assignment workable",
+  "sections": [
+    {
+      "heading": "A small deadline detail deserves a careful reading",
+      "paragraphs": [
+        "On December 2, KEYT published a Stacker-distributed account of Centrical's coaching analysis. Centrical's own account describes the same findings: among 200,000 coaching actions assigned to more than 50,000 employees, completion was 84% for actions with a due date and 72% for those without one. The organizations included banking, hospitality and customer service outsourcing. The timely development is this new coverage, not evidence that the underlying records were collected this week.",
+        "The distinction between coverage and verification matters. KEYT identifies the story as produced by Centrical and reviewed and distributed by Stacker. These are two linkable accounts of one vendor's analysis, not independent studies. Both explicitly say the findings show an association, not proof that deadlines cause better results. Managers who specify dates may also follow up differently.",
+        "My read: a coaching deadline should be a scheduling agreement, not just another demand. If the manager wants practice completed by a particular date, the assignment should explain where that practice fits and when useful feedback will follow. That is a proposed management practice, not an intervention tested in the analysis."
+      ]
+    },
+    {
+      "heading": "A completion marker is not yet evidence of learning",
+      "paragraphs": [
+        "Centrical and the distributed story define a completed coaching action as one the employee marks done. Examples include a short training module or a role-play simulation. This is a practical measure of follow-through, but it does not independently establish what someone learned or whether they can apply it in a difficult situation.",
+        "The accounts also examine performance. For targeted metrics, the reported average improvement was 0.78 standard deviations for coaching with a due date and 0.75 without one. Those numbers describe changes on standardized metric scales. They should not be presented as a demonstrated percentage increase in a team's total productivity or as a guaranteed result from adding a calendar field.",
+        "There is still a useful question beneath the headline: what helps a development assignment become actual practice? A date can make the expectation more explicit. It cannot, by itself, provide access to the learning material, a suitable opportunity to rehearse or someone qualified to review the attempt. Those are separate conditions that the assignment needs to address."
+      ]
+    },
+    {
+      "heading": "Put the practice opportunity beside the due date",
+      "paragraphs": [
+        "Consider a hypothetical customer-support employee asked to practice explaining a revised policy before the next shift rotation. The manager sets a deadline but leaves the normal workload unchanged. The employee must decide whether to delay customer work, rush the exercise or find time elsewhere. This is an illustration, not a case documented by Centrical.",
+        "A more workable assignment names the skill and the available practice opportunity together. Specify what the person should rehearse, provide approved material and agree where it fits within the supported work schedule. If the exercise requires a partner or reviewer, establish that person's availability before promising the completion date.",
+        "This does not require a new meeting for every coaching task. A short asynchronous exercise can be appropriate when the task and review standard are clear. Some practice needs live interaction. Choose the format for the skill being developed, rather than using a coaching appointment as the automatic container for all learning.",
+        "Keep the arrangement compact: the practice task, its purpose, the agreed opportunity, the due date and the feedback route. The manager's responsibility should be visible beside the employee's. A deadline becomes more credible when both parties can identify what must be available for the assignment to happen."
+      ]
+    },
+    {
+      "heading": "Close the loop with feedback, not another reminder",
+      "paragraphs": [
+        "Before assigning the exercise, decide what the reviewer will inspect. For the policy example, that might be whether the explanation is accurate, understandable and clear about exceptions. A completion tick can establish that an attempt occurred. Reviewing the attempt addresses a different question: what should the employee keep doing, and what needs another pass?",
+        "Use only the material needed for that review. A fictional scenario may be sufficient for rehearsal; collecting real customer conversations is not automatically necessary. Follow the organization's existing privacy and authorization requirements. The proposed learning loop is not a reason to introduce broader observation of employees or customers.",
+        "When an assignment slips, first examine the arrangement. Was the material accessible? Did the agreed practice opportunity survive the workload? Was the reviewer available? The answer may still involve individual follow-through, but an overdue label cannot distinguish those explanations on its own. Treat the date as a useful point for discussion, not a complete account of why the work stalled.",
+        "The cited analysis does not establish that this approach improves learning, retention or delivery. It offers a narrower signal: due dates were associated with higher recorded completion in the vendor's dataset. The practical lesson is to make follow-through possible, not simply more measurable. Set a date when it serves the learning task, then supply the opportunity and feedback that make the date worth keeping."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Centrical",
+      "title": "A Simple Way Managers Can Make Coaching More Effective: Add a Due Date",
+      "url": "https://centrical.com/resources/a-simple-way-managers-can-make-coaching-more-effective-add-a-due-date/"
+    },
+    {
+      "publisher": "KEYT, via Stacker; story produced by Centrical",
+      "title": "This 2-second coaching habit could increase your team's productivity by 4%",
+      "url": "https://keyt.com/stacker-business-economy/2026/12/02/this-2-second-coaching-habit-could-increase-your-teams-productivity-by-4/"
+    }
+  ]
+}
