@@ -1,0 +1,71 @@
+{
+  "id": "work-friendships-equal-access",
+  "slug": "work-friendships-equal-access",
+  "language": "en",
+  "title": "Work Friendships Should Not Be the Access System.",
+  "description": "A new interview about workplace friendship raises a practical coordination question: can everyone obtain decisions, context and help without belonging to the team's social circle?",
+  "topic": "Team coordination and communication design",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "readingTime": "5 min read",
+  "heroKicker": "Support connection. Keep work access independent.",
+  "sections": [
+    {
+      "heading": "A timely conversation, not a mandate to socialize",
+      "paragraphs": [
+        "On December 3, WBUR's Here & Now interviewed Hamilton College psychologist Keelah Williams about workplace friendships. KTEP republished the segment's written introduction that day, identifying WBUR as its source. Both introductions frame friendship as relevant to engagement and productivity. They are accounts of the same interview, not independent research findings. The timely development is the broadcast, not evidence that the underlying study was conducted this week.",
+        "The short written introductions do not provide the study's full methods or enough detail to evaluate a causal claim. This article therefore does not use them to promise a productivity gain from making colleagues become friends. Hamilton's institutional guidance and Williams's own website offer a narrower practical theme: relationships deserve deliberate opportunities and time. That guidance is background, not newly released workplace evidence.",
+        "My read: support the conditions for friendship, but keep essential work access independent of friendship. A colleague should be able to find a decision, obtain necessary context and ask for help without first becoming part of a social circle. This is a coordination recommendation inspired by the conversation, not an intervention validated by the cited research."
+      ]
+    },
+    {
+      "heading": "Helpful relationships can conceal a missing work route",
+      "paragraphs": [
+        "Consider a hypothetical team whose experienced members often discuss projects over lunch. Someone mentions that a delivery requirement has changed. The people present adjust their work, but the decision never reaches the project record. A newer colleague continues using the previous requirement. This is an illustration, not a case documented by Williams or the broadcasters.",
+        "The lunch is not the problem. Neither is the friendship. The problem is that a conversation has become the only route to information needed for the assignment. Asking the newer colleague to socialize more would make a procedural gap sound like an individual shortcoming. The appropriate repair is to publish the changed requirement where the work is coordinated.",
+        "The same distinction applies to help. An experienced colleague may willingly explain an unfamiliar process to a friend. That generosity is valuable. But if everyone else must discover whom to approach through private introductions, the team has no dependable help route. Personal relationships should improve the experience of working together, not determine eligibility for basic support.",
+        "A useful design test is to imagine a competent person who is new, works a different schedule or simply prefers to keep personal life separate. Can that person still complete the assignment using the team's supported information and assistance channels? This tests the work arrangement without judging anyone's sociability."
+      ]
+    },
+    {
+      "heading": "Give connection and coordination different homes",
+      "paragraphs": [
+        "Keep optional connection genuinely optional. Offer low-pressure opportunities at varied times where practical, and avoid treating attendance as evidence of commitment. Hamilton's guidance discusses intentional connection and investing time; Williams's website also emphasizes designing conditions in which relationships can form. Neither point requires turning friendship into a performance expectation.",
+        "Separately, define where work-critical changes belong. A decision made during an informal conversation should reach the normal project record before colleagues are expected to act on it. Include what changed, which assignment it affects and who can answer questions. Do not archive the whole social conversation. The work consequence is what needs to become shared.",
+        "Create an open help route for recurring questions. Name a supported channel or responsible role, with a realistic expectation for when someone will respond. If a private exchange resolves a general process question, put the reusable answer in an authorized shared location. Keep confidential cases under their existing restrictions rather than interpreting equal access as permission to expose everything.",
+        "For onboarding, distinguish a friendly introduction from an operational dependency. A buddy can make a new colleague feel welcome, but essential instructions should remain available if that buddy is away. Assign the organization responsibility for access to the relevant records, tools and support. Do not make one person's goodwill carry the whole onboarding process."
+      ]
+    },
+    {
+      "heading": "Inspect access without mapping people's friendships",
+      "paragraphs": [
+        "Start with one ordinary handoff. Ask the recipient to locate the current requirement, identify the responsible person and explain how to obtain help. Where information is missing, trace the work route rather than the employee's social network. Did the requirement remain in an informal conversation? Was the support contact undocumented? Was the shared record inaccessible?",
+        "There is no need to score friendships, inspect private chats or rank people by social participation. A bounded review of the assignment can reveal the missing coordination step. Ask colleagues about obstacles without requiring them to disclose personal relationships. The purpose is equal operational access, not a new form of interpersonal monitoring.",
+        "The cited sources do not establish that this proposed approach improves delivery or eliminates exclusion. Its aim is more specific: make the team's necessary information and assistance available through explicit work routes. Friendship can remain personal, voluntary and valuable. The organization should make room for it while ensuring that someone who skips lunch does not also miss the information needed to do the job."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "WBUR, Here & Now",
+      "title": "Can work friendships be key to productivity, creativity and workplace stability?",
+      "url": "https://www.wbur.org/hereandnow/2026/12/03/work-friends"
+    },
+    {
+      "publisher": "Hamilton College",
+      "title": "4 Tips for Making Friends with Prof. Keelah Williams",
+      "url": "https://www.hamilton.edu/news/stories/4-tips-for-making-friends-with-professor-keelah-williams"
+    },
+    {
+      "publisher": "KTEP, republishing WBUR",
+      "title": "Can work friendships be key to productivity, creativity and workplace stability?",
+      "url": "https://www.ktep.org/arts/2026-12-03/can-work-friendships-be-key-to-productivity-creativity-and-workplace-stability"
+    },
+    {
+      "publisher": "Keelah Williams",
+      "title": "Keelah Williams, PhD, JD",
+      "url": "https://www.kegwilliams.com/"
+    }
+  ]
+}
