@@ -1,0 +1,74 @@
+{
+  "id": "async-updates-specific-uncertainty",
+  "slug": "async-updates-specific-uncertainty",
+  "language": "en",
+  "title": "An Uncertain Forecast Can Still Be a Clear Work Update.",
+  "description": "New coverage of research on hedging separates perceived confidence from certainty. Async teams can make forecasts conditional without leaving colleagues unsure how to proceed.",
+  "topic": "Async work and communication design",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "readingTime": "5 min read",
+  "heroKicker": "Name the uncertainty. Keep the next step clear.",
+  "sections": [
+    {
+      "heading": "A qualification is not automatically a weak message",
+      "paragraphs": [
+        "On December 4, Harvard Business School's Working Knowledge published a new account of research by Demi Oba, Jonah Berger and Reihane Boghrati on communicating uncertainty. The paper appeared in the July 2026 edition of the Journal of Consumer Psychology, following online publication in May. The timely development is the new institutional coverage, not research conducted this week.",
+        "The paper's publisher-deposited abstract and Wharton's earlier account describe two dimensions of hedging: whether the language conveys a personal perspective, and how likely it suggests an outcome is. They report that personal-perspective and higher-likelihood hedges can be more persuasive because they convey greater perceived confidence. Working Knowledge describes the same distinction. These are accounts of one research program, not separate replications.",
+        "The investigation combines experiments with analysis of online reviews. It examines persuasion, not whether a team's written updates reduce interruptions or improve delivery. That boundary matters. A statement can sound convincing without being accurate, and persuasive wording should not become a substitute for an honest assessment.",
+        "My read: an asynchronous update can acknowledge uncertainty while remaining operationally clear. The writer need not guarantee the forecast to explain what colleagues should do next. This is a proposed communication practice inspired by the research, not a workplace intervention established by it."
+      ]
+    },
+    {
+      "heading": "Separate the forecast from the instruction",
+      "paragraphs": [
+        "Consider a hypothetical project update: 'We might finish the review soon.' It communicates uncertainty, but leaves the recipient with several unresolved questions. Is the review nearly complete? What could delay it? Should dependent work begin? Does anyone need to respond? This is an illustration, not a case documented by the researchers.",
+        "A more useful version might say: 'I expect the review to finish on Thursday, provided the remaining test passes. Continue preparing the release notes, but do not send the customer announcement yet. I will update this record after the test result.' The forecast is conditional. The supported next action is not hidden inside that qualification.",
+        "The difference is not simply replacing 'might' with a more confident word. It is separating what the writer expects from what the recipient is authorized or asked to do. A likely completion date is not necessarily a delivery commitment. A prediction about readiness is not approval to publish.",
+        "This distinction is especially useful when colleagues read at different times. They cannot rely on hearing the speaker's tone or immediately asking what 'soon' means. The written message should make its operational meaning available without pretending that the uncertain part has been resolved."
+      ]
+    },
+    {
+      "heading": "Attach the uncertainty to something specific",
+      "paragraphs": [
+        "For one recurring status update, name the proposition that is uncertain. 'The schedule is uncertain' may be too broad. 'The review date depends on the remaining test result' tells the recipient where the uncertainty sits. Avoid making every sentence tentative when only one dependency is unresolved.",
+        "Then identify the relevant condition and its current state. Distinguish a result already observed from an expectation about what will happen. If the condition is unknown, say that. There is no need to invent a probability or select 'likely' simply because it sounds more persuasive. Choose language that fits the information available.",
+        "State the next action separately. The recipient may be able to prepare material, continue independent work or wait for an explicit approval. Specify which interpretation applies. If a decision is genuinely blocked, name the blocked action rather than making the entire project sound unavailable.",
+        "Finally, identify the event that will trigger a revision and who will provide it. A test result, an agreed review or a supplier response can give the update a useful boundary. Set a realistic check-in when there is no dependable event. Do not promise an immediate answer merely to make an uncertain forecast feel tidy.",
+        "Keep this compact and use the existing work record. The aim is not another reporting template filled with reassurance. It is a message whose qualification points to a specific unresolved condition, while its instruction tells the colleague how to proceed."
+      ]
+    },
+    {
+      "heading": "Review interpretation, not how confident people sound",
+      "paragraphs": [
+        "Try the practice on ordinary, low-stakes coordination before extending it. Ask a recipient to explain what they understand to be expected, what remains conditional and what action they can take. If those answers differ from the writer's intention, revise the message. This checks interpretation rather than rewarding a particular writing style.",
+        "Inspect recurring clarification questions at the workflow level. Are colleagues asking for the missing condition, mistaking a forecast for a commitment or waiting because the next step was never stated? A small sample of authorized work updates is enough to begin examining the pattern. Do not turn uncertainty language into an employee confidence score or inspect private conversations.",
+        "Wharton's account explicitly advises communicating the right amount of uncertainty and specifying it. The research does not justify making weak forecasts sound stronger, nor does it establish that this proposed format will improve team productivity. Consequential commitments still need the organization's normal approval and review processes.",
+        "The lesson is narrower: uncertainty about an outcome does not require ambiguity about the work. Write the forecast honestly, expose the condition and make the next step explicit. A colleague should be able to act appropriately without first persuading you to sound certain."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Harvard Business School, Working Knowledge",
+      "title": "Want to Sound More Convincing? Admit That You're Not Sure",
+      "url": "https://www.library.hbs.edu/working-knowledge/want-to-sound-more-convincing-admit-that-youre-not-sure"
+    },
+    {
+      "publisher": "Knowledge at Wharton",
+      "title": "Can Hedging Make You a Better Communicator?",
+      "url": "https://knowledge.wharton.upenn.edu/article/can-hedging-make-you-a-better-communicator/"
+    },
+    {
+      "publisher": "Journal of Consumer Psychology, Wiley",
+      "title": "Effectively communicating uncertainty: The persuasive impact of different types of hedges",
+      "url": "https://doi.org/10.1002/jcpy.70026"
+    },
+    {
+      "publisher": "Crossref, publisher-deposited abstract and metadata",
+      "title": "Effectively communicating uncertainty: The persuasive impact of different types of hedges",
+      "url": "https://api.crossref.org/works/10.1002/jcpy.70026"
+    }
+  ]
+}
