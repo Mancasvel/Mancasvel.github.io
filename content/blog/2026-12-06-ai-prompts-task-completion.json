@@ -1,0 +1,68 @@
+{
+  "id": "ai-prompts-task-completion",
+  "slug": "ai-prompts-task-completion",
+  "language": "en",
+  "title": "A Suggested Next Prompt Is Not a Reason to Keep Working.",
+  "description": "OpenAI's new composer predictions make another request easier to start. Focused work needs a separate rule for recognizing when the current assignment is complete.",
+  "topic": "Focus, attention design and AI-assisted work",
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
+  "readingTime": "5 min read",
+  "heroKicker": "Let the deliverable decide when the conversation ends",
+  "sections": [
+    {
+      "heading": "The interface can always offer another turn",
+      "paragraphs": [
+        "On December 4, OpenAI's Business and Enterprise release notes announced that composer predictions were out of beta. After a reply, users may see a suggested next message based on the current conversation. In the supported Codex desktop threads, pressing Tab adds the suggestion to the message box. Users can edit it before sending, write their own message or turn predictions off in the composer settings.",
+        "Both workplace announcements limit current availability to local and SSH threads in the Codex desktop app. They should not be read as a claim that every workplace chat now offers this feature. Both also distinguish generating a suggestion from sending it: suggestions do not cost extra, consume credits or count toward usage limits, while normal limits and billing apply to a message that is sent.",
+        "These are two first-party accounts of the product change, not independent evidence about its effects on productivity. They establish what OpenAI says the interface does. They do not establish whether predictions help people finish sooner, encourage unnecessary work or change the quality of a completed assignment.",
+        "My read: an easier next request makes a separate completion rule more important. A conversation can remain capable of continuing after the work it supports is finished. The decision to continue should come from an unresolved need in the assignment, not simply from the presence of a plausible next prompt."
+      ]
+    },
+    {
+      "heading": "A relevant extension can still be outside the assignment",
+      "paragraphs": [
+        "Consider a hypothetical developer asked to correct an error in a report export. The agreed result is a narrowly scoped fix, checked against the expected export behavior and recorded for review. After the assistant helps prepare the change, the interface offers another request about reorganizing nearby code. This is an illustration, not a documented incident or a claim about the suggestions OpenAI actually generates.",
+        "The extension may be sensible. It might even uncover useful maintenance work. But its relevance does not make it part of the original assignment. A refactor could require additional tests, broader review or a different delivery window. Accepting the next request would create a new scope decision, even if starting it takes only a keystroke.",
+        "The same distinction applies to non-coding work supported by AI. A finished briefing can generate an invitation to explore another comparison, produce another version or expand an appendix. Sometimes that is necessary. Sometimes it is a separate possibility that should wait. The question is not whether the assistant can contribute more, but whether the current deliverable still needs that contribution.",
+        "This is a design risk to examine, not a measured consequence of composer predictions. Nothing in the cited announcements demonstrates that people lose focus because the option appears. The useful distinction is between reducing the effort of expressing an intention and supplying a new intention that the assignment did not require."
+      ]
+    },
+    {
+      "heading": "Define the finish before choosing the next prompt",
+      "paragraphs": [
+        "Before opening an AI-assisted task, describe the required result and the checks that make it ready. Keep this proportionate. For the export example, name the expected behavior, the necessary verification and the review destination. A small assignment needs a small completion rule, not a ceremonial checklist.",
+        "When a suggested continuation appears, compare it with that rule. Does it address a failed check, missing evidence or an unresolved requirement? If so, continuing may be justified. Does it introduce an optional improvement after the checks are satisfied? Capture that improvement separately, with enough context to evaluate later, instead of silently extending the task.",
+        "Treat stopping as an ordinary outcome. A useful assistant can help bring the artifact to its review destination without needing another conversational turn. Preserve the final result and any genuine unresolved issue in the existing work record. Do not confuse a long thread with a complete handoff, or a short thread with insufficient effort.",
+        "Individuals can also choose whether predictions suit the work they are doing. OpenAI documents a Show predictions control under Settings, General, Composer. Turning it off is an available interface choice, not evidence of resistance to AI. A person may value suggestions during exploration and prefer fewer prompts while executing a bounded assignment.",
+        "For teams, avoid turning accepted suggestions or conversation length into performance targets. The proposed practice is to clarify the deliverable, not to police how colleagues interact with an assistant. Review the work against its requirements rather than rewarding continued engagement with the tool."
+      ]
+    },
+    {
+      "heading": "Test completion without measuring conversational activity",
+      "paragraphs": [
+        "Try this approach on a few ordinary, low-stakes assignments. At review, ask whether the agreed result is ready, whether an extension was necessary to satisfy it and whether optional work was kept separate. Use the authorized task record and finished artifact. Private prompt histories are not needed to begin that discussion.",
+        "The exercise may reveal that the completion rule was too narrow, that a necessary check was missing or that useful exploratory work deserves its own assignment. Adjust accordingly. A stopping rule should prevent accidental scope expansion, not suppress discoveries or discourage appropriate verification.",
+        "The product announcements do not validate this management approach or promise that disabling predictions improves focus. The lesson is more modest: making another request easy does not establish that another request is needed. Let the work's remaining requirements justify continuation. When those requirements are satisfied, finishing is a legitimate use of an intelligent tool."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT Business release notes: December 4, 2026, Composer predictions",
+      "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+    },
+    {
+      "publisher": "OpenAI Help Center",
+      "title": "ChatGPT Enterprise and Edu release notes: December 4, 2026, Composer predictions",
+      "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes"
+    },
+    {
+      "publisher": "Releasebot, reproducing OpenAI's personal-plan release notes",
+      "title": "ChatGPT Updates by OpenAI: December 4, 2026",
+      "url": "https://releasebot.io/updates/openai/chatgpt"
+    }
+  ]
+}
