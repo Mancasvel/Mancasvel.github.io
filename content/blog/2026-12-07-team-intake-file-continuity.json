@@ -1,0 +1,73 @@
+{
+  "id": "team-intake-file-continuity",
+  "slug": "team-intake-file-continuity",
+  "language": "en",
+  "title": "Your Intake Workflow Should Survive Its Creator's Absence.",
+  "description": "Google Forms now supports file uploads in shared drives. The useful team-design lesson is to test whether incoming work remains usable when the person who built the form is unavailable.",
+  "topic": "Workflow continuity and intelligent team management",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": "5 min read",
+  "heroKicker": "Test the whole intake route, not just the form",
+  "sections": [
+    {
+      "heading": "A small storage change exposes a larger workflow question",
+      "paragraphs": [
+        "On December 4, Google announced that file upload questions now work in Google Forms stored in shared drives. Its weekly recap confirms the change and the previous restriction: forms collecting files had to remain in My Drive, even when a team kept its other work in a shared drive. The timely development is the product announcement, not a new study of team productivity.",
+        "Google says uploaded files are saved in the same shared drive as the form, with a response folder and a subfolder for each upload question. The files therefore belong to the team rather than an individual. Google's Forms help documentation also describes uploading into a shared drive. These are first-party accounts of product behavior, not independent evidence that moving a form improves delivery.",
+        "My read: recurring intake should be tested against the creator's absence. A request can arrive successfully while still being difficult for the next responsible colleague to process. The practical objective is not merely shared storage. It is a supported route from submission to review that does not depend on one person's account or memory."
+      ]
+    },
+    {
+      "heading": "Receiving a file is not the same as receiving workable input",
+      "paragraphs": [
+        "Consider a hypothetical team collecting supplier documents through a form. The creator sees the responses, knows where the attachments land and understands which document belongs to which request. A colleague covering during an absence can open the response list but cannot locate the relevant file or determine which version should be reviewed. This is an illustration, not an incident documented by Google.",
+        "The form has performed its visible job: it accepted the submission. The workflow has not yet performed its job: it has not made that submission usable by the person responsible for the next step. Asking the creator for help may resolve the immediate case, but it leaves the arrangement dependent on the same private knowledge.",
+        "A shared drive can address part of that dependency. It does not explain the review sequence, settle document requirements or assign responsibility. Team-owned files still need an intelligible relationship to the work they support. Otherwise, moving the storage location simply gives more people access to a puzzle.",
+        "This is why the test should begin with an ordinary request rather than a list of configured features. Can the covering colleague identify the submission, open its attachments and explain what happens next? The answer describes the work route more directly than knowing that a shared drive exists."
+      ]
+    },
+    {
+      "heading": "Move the connected material, then test the handoff",
+      "paragraphs": [
+        "Google's announcement includes an important migration detail. When moving an existing form with upload questions from My Drive to a shared drive, it advises moving the file upload folder into the same shared drive too. Otherwise, the user is prompted to restore the form, which creates new folders. Moving the entry point is therefore not sufficient preparation on its own.",
+        "For a bounded trial, choose one low-risk intake process and inventory its connected material: the form, response record, uploaded files and any instructions or automation used to route the submission. Identify what must remain connected before changing locations. Keep existing records intact and follow the organization's normal change process rather than experimenting on a live, consequential queue.",
+        "Check permissions from the roles that actually use the process. The person maintaining the form, the person reviewing submissions and the person providing cover may need different access. Google's announcement says editors adding upload questions must be able to create folders in the shared drive. That is a specific configuration requirement, not a reason to give every participant broad permissions.",
+        "Submit a fictional request with a harmless attachment. Have the covering colleague follow it through the normal review route without relying on the creator's private messages. Check that the attachment can be matched to its response, that the next responsibility is clear and that any existing automation still behaves as intended. These are proposed checks, not outcomes demonstrated by the announcement.",
+        "Document only the missing operational details. A short instruction beside the intake record can explain where attachments land, who reviews them and where an exception belongs. The aim is a maintainable handoff, not a second manual that becomes another object only its author understands."
+      ]
+    },
+    {
+      "heading": "Continuity does not require wider disclosure",
+      "paragraphs": [
+        "Choose the destination for the information being collected, not simply the largest team drive available. Applications, supplier records and project documents can have different confidentiality requirements. Preserve the relevant restrictions and review whether existing drive membership is appropriate before routing new uploads there. Team ownership should remove an individual dependency without removing necessary boundaries.",
+        "Also test the submitter's experience under the applicable access and sign-in rules. A better internal storage arrangement does not automatically make an intake route suitable for every external contributor. Check availability before planning a move: Google lists a gradual Rapid Release rollout beginning December 2, with Scheduled Release beginning January 6, 2027. Neither announcement means the feature is already visible in every eligible account.",
+        "Review exceptions at the workflow level: an inaccessible attachment, an unmatched response, an unclear reviewer or a broken notification. Do not turn successful cover into a score of individual indispensability. The purpose is to identify where the organization still depends on an undocumented step, then make that step supportable.",
+        "The cited sources establish a useful capability, not a measured productivity gain from this proposed approach. The management lesson is narrower: an intake process is ready for a team when incoming material remains usable by the authorized next person. Test that continuity before an absence makes the dependency visible."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Google Workspace Updates",
+      "title": "Use file upload questions in Google Forms stored in shared drives",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html"
+    },
+    {
+      "publisher": "Google Workspace Updates",
+      "title": "Google Workspace Weekly Recap - December 4, 2026",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html"
+    },
+    {
+      "publisher": "Google Docs Editors Help",
+      "title": "Choose a type of question for your form: File upload",
+      "url": "https://support.google.com/docs/answer/7322334"
+    },
+    {
+      "publisher": "Releasebot, reproducing Google's release announcement",
+      "title": "Google Forms: Use file upload questions in Google Forms stored in shared drives, December 4, 2026",
+      "url": "https://releasebot.io/updates/google"
+    }
+  ]
+}
