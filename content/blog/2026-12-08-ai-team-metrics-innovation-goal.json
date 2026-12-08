@@ -1,0 +1,72 @@
+{
+  "id": "ai-team-metrics-innovation-goal",
+  "slug": "ai-team-metrics-innovation-goal",
+  "language": "en",
+  "title": "Your AI Team Metric Should Match the Kind of Progress You Want.",
+  "description": "New university coverage of a teamwork experiment separates typical proposal quality from exceptional ideas. An AI pilot needs to specify which outcome it is trying to improve.",
+  "topic": "Thoughtful team metrics and AI-assisted work",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "readingTime": "5 min read",
+  "heroKicker": "Choose the objective before choosing the score",
+  "sections": [
+    {
+      "heading": "One experiment, two different management questions",
+      "paragraphs": [
+        "On December 7, the University of Michigan published a new account of research on generative AI and teamwork co-authored by Ross School of Business researcher Fabrizio Dell'Acqua. The article discusses a field experiment involving 791 Procter & Gamble professionals working on product innovation challenges. Participants were randomly assigned to work individually or in two-person teams, with or without AI. The timely development is the university's coverage, not an experiment conducted this week.",
+        "The journal's publisher-deposited abstract confirms the experimental design and reports that individuals using AI matched the performance of teams without AI. Michigan's account and Harvard Business School's earlier coverage identify a different result at the upper end: teams using AI were roughly three times as likely as individuals without AI to produce proposals ranked in the top 10%. These sources describe the same research, not independent replications.",
+        "Those findings answer different questions. Matching another group's average proposal quality is not the same outcome as increasing the chance of an exceptional proposal. Neither result establishes that AI can replace a colleague across an entire job. My read: before evaluating an AI pilot, a team should decide which kind of progress it wants. A score cannot make that choice on the team's behalf."
+      ]
+    },
+    {
+      "heading": "Typical quality and exceptional quality are not interchangeable",
+      "paragraphs": [
+        "Consider a hypothetical product team with two assignments. One is preparing a dependable comparison of existing packaging options. The other is exploring unfamiliar packaging concepts that could justify further investigation. Both involve proposals, but their purposes differ. The comparison needs adequate coverage and reliable reasoning. The exploration needs promising alternatives, including ideas that may not resemble the team's usual answers.",
+        "If the team applies one average-quality score to both assignments, it may miss an important distinction. A consistently competent set of comparisons can be valuable even without a standout concept. An exploratory session could produce several unremarkable options and one unusually promising direction. An average describes the batch, but does not fully describe why that batch matters.",
+        "The reverse mistake is equally important. Celebrating the best proposal can obscure weak everyday work. A striking concept does not compensate for inaccurate requirements in a routine comparison. This is an illustrative management problem, not a failure documented in the P&G experiment. The appropriate measure depends on what the assignment is meant to accomplish.",
+        "The research's top-10% category is also relative to the proposals evaluated in that experiment. It is not a universal innovation threshold, proof of a successful product launch or a financial return. Teams should not copy that label into a dashboard and assume it carries the same meaning in their own work."
+      ]
+    },
+    {
+      "heading": "Give the pilot an outcome statement before a dashboard",
+      "paragraphs": [
+        "Start with a bounded assignment and write its intended outcome in ordinary language. For a recurring comparison, the objective might be to produce a reviewable recommendation that meets the existing quality standard with less preparation effort. For exploration, it might be to generate more candidates that a qualified panel considers worth investigating. These are proposed pilot objectives, not results established by the cited study.",
+        "Then decide how that outcome will be assessed. Routine work needs a stable quality floor alongside any effort measure. Exploratory work needs a defined reason for advancing a candidate, such as a credible customer need, a plausible mechanism and a question that can be tested. Keep the assessment attached to the artifact, rather than counting prompts or treating AI use itself as success.",
+        "Choose the comparison deliberately. The P&G study distinguished individuals and teams, each with and without AI. A workplace pilot need not reproduce that entire experiment, but it should say what arrangement the new approach is being compared with. Comparing an AI-assisted individual with an unassisted pair is not the same question as comparing the same team before and after AI support.",
+        "Account for the effort of everyone involved, including evaluation and follow-up. Do not declare a gain from faster preparation while leaving the review burden outside the measurement. For an exploratory assignment, preserve the route from a promising proposal to investigation. A high rating is an invitation to examine an idea, not authorization to implement it.",
+        "Where practical, use consistent criteria and reviewers who do not know which work arrangement produced each artifact. The aim is a fair assessment of the proposed change. It is not to rank employees, collect private conversations or turn an experiment in work design into an individual performance target."
+      ]
+    },
+    {
+      "heading": "Read the result against the objective, not the headline",
+      "paragraphs": [
+        "The journal abstract reports that AI helped participants produce more balanced technical and commercial solutions. It also distinguishes generating ideas from selecting them, noting that human judgment retained value in evaluation. That supports a careful boundary: a proposal's apparent breadth and initial quality do not settle whether it should become the team's next commitment.",
+        "The study concerns a particular innovation setting at one company. It does not establish the best staffing arrangement for every team, demonstrate long-term delivery gains or validate the pilot design proposed here. An organization should test its own task and avoid translating a result about proposals into a blanket instruction to reduce collaboration.",
+        "The useful lesson is to keep the objective visible when interpreting the score. Are you seeking dependable everyday output, promising exploratory options or both? Preserve minimum standards in either case, but do not let one measure quietly substitute for the other. AI evaluation becomes more useful when the team can explain what the measured improvement is actually for."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "University of Michigan News",
+      "title": "From tool to teammate: Human-AI collaboration boosts performance and innovation, study finds",
+      "url": "https://news.umich.edu/from-tool-to-teammate-human-ai-collaboration-boosts-performance-and-innovation-study-finds/"
+    },
+    {
+      "publisher": "Harvard Business School, Working Knowledge",
+      "title": "When AI Joins the Team, Better Ideas Surface",
+      "url": "https://www.library.hbs.edu/working-knowledge/when-ai-joins-the-team-better-ideas-surface"
+    },
+    {
+      "publisher": "Organization Science, INFORMS",
+      "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+      "url": "https://doi.org/10.1287/orsc.2025.20702"
+    },
+    {
+      "publisher": "Crossref, publisher-deposited abstract and metadata",
+      "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+      "url": "https://api.crossref.org/works/10.1287/orsc.2025.20702"
+    }
+  ]
+}
