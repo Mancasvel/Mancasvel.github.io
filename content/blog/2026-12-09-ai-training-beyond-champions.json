@@ -1,0 +1,64 @@
+{
+  "id": "ai-training-beyond-champions",
+  "slug": "ai-training-beyond-champions",
+  "language": "en",
+  "title": "AI Training Should Reach Beyond the People Already Winning.",
+  "description": "New Northeastern coverage links formal AI training with reported time savings. The management question is who gets a supported opportunity to learn, not just who already shows results.",
+  "topic": "Intelligent team management and workplace AI learning",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "readingTime": "5 min read",
+  "heroKicker": "Do not make early success the admission requirement",
+  "sections": [
+    {
+      "heading": "The training opportunity is part of the story",
+      "paragraphs": [
+        "On December 8, Northeastern Global News published a new account of the university's AI & Society survey. The underlying report, published in November, examines how American workers use AI and how much time they say it saves. The timely development is the new institutional coverage, not a survey conducted this week.",
+        "The survey collected responses from 38,375 U.S. adults between June 21 and August 11, 2026. Its workplace analysis includes 20,275 workers. The report defines AI users as workers using the technology for work at least monthly. Among users with formal employer-provided training, 83% reported saving at least an hour a week, compared with 67% of users without formal training. The university's coverage confirms that comparison.",
+        "Both sources also describe a distribution problem: higher-income and more educated workers were more likely to receive training, while these groups already reported some of the largest time savings. These are accounts of the same survey, not independent replications. They do not establish that training caused the difference.",
+        "My read: an organization should inspect how learning opportunities are allocated before treating early AI success as a reason to concentrate more support on the same people. Existing results may identify useful expertise. They should not become the admission requirement for acquiring it."
+      ]
+    },
+    {
+      "heading": "A successful champion is not a complete invitation list",
+      "paragraphs": [
+        "Consider a hypothetical team offering an advanced AI workshop. The manager invites colleagues who have already demonstrated impressive uses, expecting them to bring practical examples and share what they learn. That can be a sensible way to develop champions. But if every subsequent opportunity follows the same selection rule, colleagues without an early success never get a supported route into the program.",
+        "This is an illustration, not an employer practice documented in the survey. It exposes a circular rule: demonstrate a benefit to receive the support intended to help you discover a benefit. A person may have suitable work to explore without yet having a polished demonstration. Their absence from the showcase does not settle their learning potential.",
+        "Separate two purposes. Specialist development can legitimately build on demonstrated capability. Introductory learning should offer a credible entry route for people with an appropriate task, including those who have not already become confident users. Both purposes can coexist without pretending that every job benefits equally from the same tool.",
+        "The distinction is about opportunity, not compulsory adoption. A worker should not need to produce an AI success story to obtain relevant instruction. Equally, receiving instruction should not oblige them to use AI where the work, information restrictions or quality requirements make it unsuitable."
+      ]
+    },
+    {
+      "heading": "Give entry-level learning its own selection rule",
+      "paragraphs": [
+        "For the next learning round, state which purpose each place serves. Reserve some opportunities for developing existing specialists and others for exploring an appropriate task without requiring prior AI achievement. Publish the entry criteria through an ordinary work channel, rather than relying only on a manager's memory of enthusiastic volunteers.",
+        "Invite people to describe a recurring assignment they would like to examine. A short account of the input, expected result and current difficulty is enough. Do not require a prompt portfolio, private conversation history or a quantified saving before admission. The proposal should identify work worth learning about, not prove the conclusion the learning is meant to investigate.",
+        "Provide equivalent basic conditions: access to an approved tool, permitted examples and a clear way to obtain help. Otherwise, the invitation may be formally open while the practical opportunity remains uneven. Use fictional or appropriately sanitized material where real work contains confidential information.",
+        "Where places are limited, explain how they are allocated and how another employee can enter a later round. Include relevant roles that have not appeared in the initial demonstrations. Avoid assuming that demographic patterns in a national survey describe particular colleagues, and do not collect household income or other unnecessary personal information to build the invitation list.",
+        "Keep champions involved as contributors rather than making them the sole gatekeepers. Their examples can reveal useful techniques and limitations. Learners should also have a route to questions that do not resemble the champion's work. This is a proposed allocation practice, not an intervention tested by Northeastern."
+      ]
+    },
+    {
+      "heading": "Do not turn the association into a training promise",
+      "paragraphs": [
+        "The report explicitly warns that employers may offer training where AI is already most useful. Trained and untrained users can differ in their jobs and employers. Its hours-saved measure is self-reported, does not account for time AI might cost workers and was asked only of users who reported a benefit. Those limitations rule out promising that a workshop will reproduce the reported difference.",
+        "Review the learning opportunity on its own terms. Could an eligible colleague discover it, understand the criteria and participate with supported access? Could someone without an early success bring an appropriate task? Examine participation at a proportionate role or team level, without turning attendance or AI enthusiasm into an employee performance score.",
+        "A legitimate result may be discovering that the proposed use is unsuitable or needs stronger checks. Preserve that finding instead of requiring every participant to report a saving. The learning program should improve informed choices, not manufacture a collection of positive testimonials.",
+        "The lesson is not to stop investing in capable early users. It is to avoid letting early advantage determine every later opportunity. Develop specialists deliberately, while keeping an entry route open to colleagues who have not yet had the same chance. AI training is more credible when success can be an outcome of support, not only its prerequisite."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Northeastern Global News",
+      "title": "AI saves time for a sliver of the workforce, Northeastern survey shows",
+      "url": "https://news.northeastern.edu/2026/12/08/does-ai-save-time-at-work/"
+    },
+    {
+      "publisher": "Northeastern University, Institute for Information, the Internet & Democracy",
+      "title": "AI and Time at Work: For a Few Workers, Most of the Hours Saved",
+      "url": "https://www.nuinfoinstitute.org/publications-1/ai-and-time-at-work"
+    }
+  ]
+}
