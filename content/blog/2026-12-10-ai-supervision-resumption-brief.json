@@ -1,0 +1,73 @@
+{
+  "id": "ai-supervision-resumption-brief",
+  "slug": "ai-supervision-resumption-brief",
+  "language": "en",
+  "title": "Make AI Supervision Resumable Before Making It Mobile.",
+  "description": "Linear's new Workbench puts agent sessions across desktop, phone and web. The attention-design question is whether a reviewer can return without reconstructing the whole assignment.",
+  "topic": "Attention design and emerging workplace tools",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readingTime": "5 min read",
+  "heroKicker": "Design the return to delegated work",
+  "sections": [
+    {
+      "heading": "Access from anywhere is not the same as an easy return",
+      "paragraphs": [
+        "On December 9, Linear unveiled Workbench at its Orbit event as part of a broader product announcement. Its release page labels Workbench an opt-in beta. December 10 coverage from Axentia confirms the announcement and beta status, while TLDR links the launch coverage. This is a product development, not a study showing that mobile AI supervision improves productivity.",
+        "Linear's Workbench page describes sessions that can be started on desktop, checked from a phone and finished on the web. It also describes project-organized sessions, live previews and code changes beside the conversation that produced them. Axentia's account confirms those capabilities from Linear's published material and explicitly says its authors have not used the beta themselves.",
+        "My read: the important attention-design question is not how many places a reviewer can open an agent session. It is how much reconstruction that reviewer must do when returning. Moving a session between devices preserves access. Preserving a useful understanding of the assignment is a separate design problem."
+      ]
+    },
+    {
+      "heading": "The agent can keep working while the reviewer loses the thread",
+      "paragraphs": [
+        "Consider a hypothetical engineer who delegates a small interface correction before beginning a separate design task. The engineer checks the agent briefly on a phone between appointments, then returns to the full review later. By then, the session contains additional actions, a revised implementation and a question about an ambiguous requirement. This is an illustration, not an incident documented by Linear.",
+        "The conversation may contain everything needed to understand the change. Yet having that material available does not mean the engineer can immediately identify what changed since the previous check, which assumption remains unsettled or whether an earlier instruction still governs the work. A complete history and a useful return point serve different purposes.",
+        "The risk is a supervision pattern made of repeated partial readings. Each visit looks small, but none establishes a stable understanding of the work. Alternatively, the engineer may accept a tidy summary without inspecting the evidence needed for the decision. Neither outcome follows inevitably from mobile access. Both are design possibilities worth checking before treating convenient access as sufficient support.",
+        "A resumable review should let a person leave an unfinished assignment without carrying its entire state in memory. On return, the work should supply a reliable starting point. That does not mean compressing every session into a reassuring sentence. It means making the remaining judgment identifiable."
+      ]
+    },
+    {
+      "heading": "Keep a small resumption brief beside the evidence",
+      "paragraphs": [
+        "For a bounded trial, give one low-risk delegated assignment a short resumption brief in its authorized work record. Include the current target, material changes since the last review, the unresolved question and the evidence needed for the next decision. This is a proposed practice, not a Workbench feature established by the announcement.",
+        "The current target should describe the agreed result, not merely repeat the latest agent activity. If the assignment is to correct a displayed value without changing the surrounding layout, keep that requirement visible. A report that says files were edited does not establish whether the requested behavior is ready for review.",
+        "The changes section should identify meaningful differences from the previous review point. For example, a proposed implementation may now use a different data source or include an additional file. Link the relevant change rather than requiring the reviewer to compare two long conversations from memory. If there was no prior review, say so instead of inventing a baseline.",
+        "The unresolved question should be specific enough to answer. A choice between two interpretations of a requirement needs the interpretations and their implications. A generic request to review everything provides no useful return point. Where no human decision is needed yet, the brief should say that too, without presenting it as permission to skip eventual verification.",
+        "An AI assistant can help prepare the brief, but its account remains an aid to inspection. Link claims to the current artifact, relevant instructions and available checks. Do not let a fluent recap replace the underlying evidence. Keep confidential material in the approved workspace rather than copying it into another service for convenience."
+      ]
+    },
+    {
+      "heading": "Test the return, not the frequency of checking",
+      "paragraphs": [
+        "Linear says sessions awaiting a review or decision stand out and other sessions can be snoozed. Those controls can support selective attention, but they do not demonstrate that a reviewer understands the work on return. A visible waiting state identifies a need for attention. The resumption brief should identify what that attention must resolve.",
+        "Test the proposed practice by deliberately leaving a harmless assignment and returning later. Can the reviewer explain the current target, locate the material changes and identify the next judgment without replaying the whole session? Can they verify the brief against the actual work? If the answer is no, improve the return point rather than asking for more frequent check-ins.",
+        "Do not turn phone visits, response speed or continuous supervision into employee performance measures. Review consequential work in an appropriate setting, and use a brief mobile check only where it is genuinely sufficient. The cited sources establish capabilities and availability, not evidence that this approach saves time or produces better decisions.",
+        "The useful lesson is to make leaving and returning legitimate parts of AI-assisted work. An agent's ability to continue should not require its human reviewer to remain mentally attached throughout the run. Before expanding access across devices, make sure the next review begins with a clear question and reachable evidence, not a search for where the person left off."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Linear",
+      "title": "Introducing the Workbench",
+      "url": "https://linear.app/workbench"
+    },
+    {
+      "publisher": "Axentia",
+      "title": "Linear Workbench Explained: Agents, Linear Code and Real Costs",
+      "url": "https://axentia.in/blog/linear-workbench-agents-linear-code-costs"
+    },
+    {
+      "publisher": "Linear",
+      "title": "The new Linear",
+      "url": "https://linear.app/releases/2026"
+    },
+    {
+      "publisher": "TLDR",
+      "title": "The new Linear and related December 9 launch coverage",
+      "url": "https://tldr.tech/story/56059355-c920-4774-99a8-9f1e6f5adff0"
+    }
+  ]
+}
