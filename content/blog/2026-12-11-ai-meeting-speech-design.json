@@ -1,0 +1,67 @@
+{
+  "id": "ai-meeting-speech-design",
+  "slug": "ai-meeting-speech-design",
+  "language": "en",
+  "title": "Keep the Meeting Human, Even When AI Writes the Record.",
+  "description": "Fresh coverage of an embedded workplace AI study shows employees adapting their speech for the transcript. Teams should make important outcomes legible without turning the whole conversation into dictation.",
+  "topic": "Meeting and communication design",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "readingTime": "5 min read",
+  "heroKicker": "Clarify the outcome without scripting the conversation",
+  "sections": [
+    {
+      "heading": "The note-taker can change the conversation before it ends",
+      "paragraphs": [
+        "December 10 coverage from Bioengineer.org brings a workplace AI case study back into view: employees at IT services firm Plative were not merely receiving automated meeting summaries. They were adapting what they said so the firm's embedded agent, Plaito, could capture and retrieve it. The timely development is this new coverage. The research itself was published online on September 24, according to the journal and its publisher-deposited metadata.",
+        "The paper in Computer Supported Cooperative Work describes interviews with 14 employees, nine of whom participated in a second interview examining particular collaborative episodes. Plaito recorded and transcribed meetings by default and generated structured summaries. Both the paper and the new coverage describe people introducing topics for the recording, repeating commitments and inserting verbal cues for later retrieval. These are accounts of one organization, not independent replications or a controlled productivity experiment.",
+        "My read: teams should distinguish clarification that serves the conversation from accommodation that serves only the recorder. A brief statement of an agreed outcome can help people and software together. Asking everyone to shape every contribution around an anticipated summary is a different demand. Meeting design needs a boundary between the two."
+      ]
+    },
+    {
+      "heading": "Useful signposting does not require continuous dictation",
+      "paragraphs": [
+        "The study presents a nuanced picture. Employees reported that automatic notes allowed them to attend more actively to clients. It also describes a business analyst keeping separate reminders because the agent sometimes missed commitments, then restating action items so they would appear in the summary. The researchers interpret such clarification as potentially making information salient to colleagues as well as the AI. They do not describe every adjustment as harmful.",
+        "That distinction matters. Naming the question under discussion, identifying a relevant work item or confirming responsibility can improve a conversation's intelligibility. But the team should not assume that repetition for the model is costless, or that every missing item should be solved by changing how people speak. An omitted commitment may call for a better correction route, not another requirement to repeat it throughout the call.",
+        "Consider a hypothetical planning discussion in which colleagues are exploring two options. If every tentative suggestion is announced in the style of a formal decision, the record may become easier to summarize while the conversation becomes harder to interpret. Someone reading later could mistake exploration for agreement. This is an illustration, not an incident reported in the study.",
+        "The goal is selective clarity. Preserve room to ask unfinished questions, disagree and revise an idea. Mark the transition to an actual commitment when it happens, rather than making the entire meeting sound as though every sentence is ready for an action list."
+      ]
+    },
+    {
+      "heading": "Give the meeting a small, explicit capture boundary",
+      "paragraphs": [
+        "For a low-risk trial, choose one recurring discussion where an approved recording arrangement already exists. Explain what the resulting record is meant to support. A handoff for colleagues needs different information from a personal reminder. Do not introduce recording simply to test this practice, or treat the case study's default as a recommendation for every workplace.",
+        "Agree on a light clarification routine at natural transition points. When a question is settled, state the decision and any condition attached to it. When work is assigned, confirm the responsible person and the next step. When the discussion remains open, say that no decision has been made. These are proposed meeting practices, not an intervention evaluated by the researchers.",
+        "Keep the distinctions audible without requiring a special performance. For example, a facilitator can briefly distinguish an option being considered from the option the group has chosen. Participants should be able to correct that account immediately. A short shared confirmation is preferable to asking each person to predict which phrasing an AI system will recognize.",
+        "Provide a way to amend the record afterward if the system still misses something. The colleague responsible for the work should not need to recreate the whole discussion or arrange another meeting to correct an action item. Keep the correction attached to the authorized work record and preserve relevant uncertainty. A fluent summary is not proof that the spoken clarification survived intact.",
+        "Use only material appropriate for the recording and its intended audience. Explain access and the applicable retention arrangements through the organization's normal process. The paper's recording culture is a feature of its setting, not evidence that persistent transcripts suit every sensitive conversation."
+      ]
+    },
+    {
+      "heading": "Evaluate the accommodation, not just the summary",
+      "paragraphs": [
+        "After the trial, ask whether the clarification helped participants understand one another. Did it distinguish a proposal from a commitment? Did people have to repeat themselves primarily to satisfy the system? Could an omission be corrected without disrupting the next discussion? Inspect a small sample of permitted records alongside participant feedback, rather than grading employees on how machine-readable they sound.",
+        "The study cannot establish that this routine saves time, improves meeting quality or transfers to another organization. Its interviews and participant-selected episodes describe practices in a particular digitally oriented firm. The new coverage makes those practices timely to discuss, but does not strengthen the underlying evidence into a causal claim.",
+        "The practical lesson is to let AI support a human conversation without quietly becoming its main audience. Make decisions and commitments clear because colleagues need them. Keep exploration recognizable as exploration. When the recorder fails, improve the record or the tool before demanding that everyone converse like a transcript."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Springer Nature, Computer Supported Cooperative Work",
+      "title": "Exploring How Knowledge Workers Situate an Organisationally Embedded LLM Agent in their Collaborative Work Practices",
+      "url": "https://link.springer.com/article/10.1007/s10606-026-09549-1"
+    },
+    {
+      "publisher": "Bioengineer.org, reporting a Scienmag account",
+      "title": "Embedded AI Agent Reshaped Collaboration in One IT Services Firm",
+      "url": "https://bioengineer.org/embedded-ai-agent-reshaped-collaboration-in-one-it-services-firm/"
+    },
+    {
+      "publisher": "Crossref, publisher-deposited metadata",
+      "title": "Publication record for Exploring How Knowledge Workers Situate an Organisationally Embedded LLM Agent in their Collaborative Work Practices",
+      "url": "https://api.crossref.org/works/10.1007/s10606-026-09549-1"
+    }
+  ]
+}
