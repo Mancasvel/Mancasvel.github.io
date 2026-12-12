@@ -1,0 +1,61 @@
+{
+  "id": "ai-use-task-cadence",
+  "slug": "ai-use-task-cadence",
+  "language": "en",
+  "title": "Daily AI Use Is Not a Team Operating Goal.",
+  "description": "The OECD's new global survey finds limited daily workplace AI use. Teams should deepen useful applications without making a daily habit the measure of successful adoption.",
+  "topic": "Thoughtful team metrics and AI-assisted work",
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "readingTime": "5 min read",
+  "heroKicker": "Let the task set the rhythm",
+  "sections": [
+    {
+      "heading": "A diffusion finding is not an instruction to log in daily",
+      "paragraphs": [
+        "On December 11, the OECD released a working paper titled AI adoption is widespread but still shallow. Reuters reported its findings the same day. The Global Economic Survey on AI covers 71,652 respondents in 62 countries, with data collected between late February and early July 2026. This is a newly published account of earlier survey responses, not a measurement of workplace behavior this week.",
+        "The paper reports that daily AI use for work averages 6% of adults across surveyed OECD countries. Its population denominator matters: this is not a statement that only 6% of employees use AI daily, nor a score for a particular employer. Reuters confirms the survey's limited daily workplace use, alongside much broader use of generative AI overall. The two sources describe the same research, not independent replications.",
+        "My read: a national diffusion measure should not quietly become a team operating goal. Limited daily use may indicate considerable room for useful applications. It does not establish that every employee ought to open an AI tool every working day. A team can pursue deeper adoption while allowing the work itself to determine how often assistance is needed."
+      ]
+    },
+    {
+      "heading": "Frequency describes a rhythm, not the reason for it",
+      "paragraphs": [
+        "Consider a hypothetical colleague who uses an approved assistant to prepare a monthly comparison of supplier proposals. The tool helps organize permitted material, and the colleague checks the comparison before using it. Another colleague asks an assistant to rephrase an already adequate update each morning. The second person appears more frequently in usage records. That alone does not establish a more valuable application.",
+        "Neither example is an employer practice documented by the OECD. They illustrate why a daily-use target can obscure the cadence of the underlying assignment. A monthly task does not become a poor application because there is no reason to run it on Tuesday. Conversely, frequent interaction does not explain whether the assistant contributed anything the work needed.",
+        "The relevant distinction is between recurring usefulness and recurring presence. An application can be dependable whenever an eligible assignment arises without becoming a daily ritual. Some roles genuinely contain suitable daily tasks. Others involve less frequent occasions, restricted information or work where assistance adds little. The survey's aggregate frequency cannot decide which situation applies to a particular team.",
+        "There is also a design risk in rewarding the wrong rhythm. People may find harmless but unnecessary reasons to demonstrate use, or interrupt an established work sequence to maintain a visible habit. These are possible consequences of a proposed management rule, not effects measured by this research. Avoid creating the incentive before asking whether the task actually calls for it."
+      ]
+    },
+    {
+      "heading": "Review adoption against occasions when assistance is useful",
+      "paragraphs": [
+        "For a bounded trial, choose one recurring assignment and define when AI assistance is appropriate. State the input, intended contribution and required review. For the hypothetical supplier comparison, that could mean an approved set of proposals, an initial organization of their differences and verification against the original documents. This is a suggested management practice, not an intervention tested in the survey.",
+        "Then follow the assignment's actual cadence. If it occurs monthly, evaluate the next eligible comparison rather than requiring a daily demonstration between comparisons. Ask whether the assistant's contribution was usable, what needed correction and whether preparing and reviewing it was worthwhile. Do not treat a quiet interval with no eligible work as a failure of adoption.",
+        "Keep the reason for non-use visible without demanding private explanations. There may have been no relevant assignment, the available material may have been unsuitable for the approved service, or a manual approach may have been simpler. A short task-level note can distinguish those cases from an application that people cannot make work. Do not collect private prompt histories merely to prove engagement.",
+        "Separate learning from routine use. A scheduled exploration session can help a team discover appropriate applications, but participation in that session is not evidence that a daily workflow exists. Once an application is understood, retain the option not to invoke it when its conditions are absent. Learning should expand informed choices, not manufacture a permanent activity requirement.",
+        "The resulting review can be modest: which eligible assignments arose, where assistance was tried and what the finished work revealed. It need not become a new individual ranking. Its purpose is to understand whether the application belongs in the workflow, not to turn every empty day in a dashboard into a management conversation."
+      ]
+    },
+    {
+      "heading": "Deepen the application without enforcing a habit",
+      "paragraphs": [
+        "The OECD paper provides comparative evidence about adoption, intensity and perceived barriers. Its findings can motivate further investigation, but they do not test daily-use quotas or establish the best rhythm for an employer. A survey of adults is not an experiment showing that increasing a team's interaction frequency improves its output.",
+        "The practical lesson is to make successful adoption conditional on real work. If a suitable task arrives every day, daily use may follow naturally. If it arrives once a month, a well-supported monthly application can still deserve investment. Improve the contribution and its review before trying to increase the number of days on which the tool appears. Deeper adoption should mean a more useful role in the work, not a longer attendance streak."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "OECD, OECD Artificial Intelligence Papers No. 71",
+      "title": "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/ai-adoption-is-widespread-but-still-shallow_f08abc32/ab2795bf-en.pdf"
+    },
+    {
+      "publisher": "Reuters, via CNBC-TV18",
+      "title": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
+      "url": "https://www.cnbctv18.com/technology/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-20053109.htm/amp"
+    }
+  ]
+}
