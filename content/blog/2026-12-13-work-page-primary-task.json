@@ -1,0 +1,68 @@
+{
+  "id": "work-page-primary-task",
+  "slug": "work-page-primary-task",
+  "language": "en",
+  "title": "Give Every Work Page a Primary Task.",
+  "description": "A new Web Sustainability Guidelines draft puts efficient journeys and respectful interfaces together. Internal tools should help people do the work they came for, not compete for their attention.",
+  "topic": "Focus, digital distraction and workplace interface design",
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "readingTime": "5 min read",
+  "heroKicker": "Useful information does not all belong in the foreground",
+  "sections": [
+    {
+      "heading": "An efficient interface is also an attention decision",
+      "paragraphs": [
+        "On December 11, the W3C Sustainable Web Interest Group published another draft of the Web Sustainability Guidelines. The dated document and W3C's publication history confirm the release and its Draft Note status. This is a work in progress, not a newly binding standard or a productivity experiment.",
+        "The guidelines bring two recommendations together: design efficient, streamlined user journeys, and design interfaces that assist rather than distract. The group's separate at-a-glance summary likewise highlights efficient journeys and an experience that respects user attention. These are documents from the same initiative, not independent evidence that a particular redesign improves workplace output.",
+        "My read: internal tools deserve this combined test. A page can make its main function technically available while surrounding it with enough competing content to make the intended task hard to recognize. The question is not simply whether employees can find everything. It is whether the interface gives appropriate priority to what they came to do."
+      ]
+    },
+    {
+      "heading": "A work page is not a competition between every useful feature",
+      "paragraphs": [
+        "Consider a hypothetical employee opening a request page to submit a supplier question. The page also displays company news, recent team activity, recommended documents and a promotional card for a new internal service. Every element may have a legitimate audience. Their simultaneous prominence does not follow from their usefulness. This is an illustration, not a workplace observed by the Interest Group.",
+        "The employee's immediate need is narrower: understand which request belongs here, provide the necessary information and submit it through the correct route. A relevant policy may support that task. A company announcement may be worth reading later. Giving both equal visual weight turns the page into an invitation to reconsider several unrelated activities.",
+        "The same distinction applies to an internal knowledge page. Someone checking an expense rule should not have to identify the policy inside a general discovery experience. Browsing and completing a known task are different intentions. A useful portal can support both, but it need not ask a person to pursue both at once.",
+        "This is not an argument for empty screens. Important constraints, accessible controls and information needed to make a sound choice belong where people can see them. The design decision is which material supports the current task, which offers necessary context and which can remain discoverable without continuously occupying the foreground."
+      ]
+    },
+    {
+      "heading": "Name the primary task before rearranging the cards",
+      "paragraphs": [
+        "Start with one frequently used page, not a complete portal redesign. Write down the main reason a person opens it in a specific situation. For the hypothetical request page, that reason is submitting a correctly routed supplier question. If the team cannot agree on that purpose, changing colors and card sizes will not resolve the underlying disagreement.",
+        "Classify the existing content by its relationship to that purpose. Keep the required fields, routing explanation and relevant restrictions prominent. Place supporting guidance beside the point where it becomes useful. Move unrelated discovery content to a clearly labeled secondary area or another page. This is a proposed design practice, not an intervention evaluated in the draft.",
+        "Make the secondary route understandable. Collapsing content is not the same as making it inaccessible. A colleague should still be able to find broader guidance without guessing which unlabeled icon hides it. Keep important exceptions visible when they affect whether the request is appropriate. Do not simplify away a warning merely because it adds a line of text.",
+        "Use familiar navigation and clear labels rather than inventing a new interaction for every internal service. The long-form guidelines and their summary both emphasize efficient journeys, consistent interfaces and attention-respecting design. Those principles support inspecting the arrangement of a work page, but they do not determine the exact layout for every role.",
+        "Ask representative colleagues to attempt the intended task using permitted example material. Observe where they hesitate, open irrelevant content or need an explanation. Include people whose access needs or familiarity differ from the page creator's. A design that feels obvious to its maintainer may still require others to reconstruct its purpose."
+      ]
+    },
+    {
+      "heading": "Test usefulness without making distraction an employee score",
+      "paragraphs": [
+        "Review the page, not the person's discipline. Could colleagues identify the right route? Did they understand what information was required? Was supporting guidance available when needed? Could they reach secondary content deliberately? A wrong turn can reveal an unclear label or competing visual emphasis rather than a failure to concentrate.",
+        "Compare the original and revised arrangements on the same kind of task. Preserve evidence of misunderstandings as well as successful attempts. Do not declare success solely because the redesigned page has fewer cards or clicks. A shorter route that conceals an important condition is not necessarily a better route.",
+        "The draft provides design guidance, not an estimate of minutes saved, environmental impact or improved team performance from this proposed exercise. Those outcomes require their own appropriate evidence. Avoid turning a small usability review into individual browsing surveillance or a claim that minimalist design automatically produces deeper focus.",
+        "The practical lesson is straightforward: make each work page take a position about its primary task. Keep essential information prominent and other useful material reachable without making it compete at every visit. Attention design begins before someone chooses to ignore a distraction. It begins with deciding what the workplace interface asks them to notice."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "W3C Sustainable Web Interest Group",
+      "title": "Web Sustainability Guidelines (WSG), Group Note Draft, 11 December 2026",
+      "url": "https://www.w3.org/TR/2026/DNOTE-web-sustainability-guidelines-20261211/"
+    },
+    {
+      "publisher": "W3C Sustainable Web Interest Group",
+      "title": "Web Sustainability Guidelines (WSG) at a Glance",
+      "url": "https://w3c.github.io/sustainableweb-ig/docs/glance.html"
+    },
+    {
+      "publisher": "W3C",
+      "title": "Web Sustainability Guidelines (WSG) publication history",
+      "url": "https://www.w3.org/standards/history/web-sustainability-guidelines/"
+    }
+  ]
+}
