@@ -1,0 +1,72 @@
+{
+  "id": "shared-ai-agent-identity",
+  "slug": "shared-ai-agent-identity",
+  "language": "en",
+  "title": "Share the AI Agent, Not Its Creator's Identity.",
+  "description": "New OWASP guidance puts agent identity and credentials in view. Before sharing a workplace assistant, check whose authority it uses when a different colleague invokes it.",
+  "topic": "Privacy and identity in workplace AI",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "readingTime": "5 min read",
+  "heroKicker": "A shared interface should not silently share personal authority",
+  "sections": [
+    {
+      "heading": "Sharing an assistant creates a second identity question",
+      "paragraphs": [
+        "On December 11, the OWASP GenAI Security Project listed Part 4 of its GenAI Data Security Best Practices v2.0. Its resource page and library confirm the date and describe coverage of agentic systems, tools and Model Context Protocol integrations, including agent identity, credential management and delegation. This is a newly listed guidance resource, not evidence that a particular workplace deployment is safe or productive.",
+        "A separate December 11 article from security consultancy CoreSentinel recommends giving agents their own identities and limiting credentials to the resources, operations and timeframes a task needs. OWASP's accessible Identity and Privilege Abuse guidance likewise recommends per-agent identities and task-scoped, time-bound permissions. These are security recommendations, not results from a controlled workplace study.",
+        "My read: teams should apply them at the moment an assistant becomes shared. There are two different questions: who can open the assistant, and whose authority the assistant uses afterward. Answering the first does not answer the second. A convenient team interface should not quietly turn its creator's personal access into a service available to everyone."
+      ]
+    },
+    {
+      "heading": "The colleague asking and the identity acting can diverge",
+      "paragraphs": [
+        "Consider a hypothetical project coordinator who builds an assistant connected to an internal document service. The connection initially uses the coordinator's account. The assistant is later shared with colleagues to prepare project briefs. One colleague asks for information that their own account cannot retrieve, but the coordinator's account can. This is an illustration, not an incident reported in the cited sources.",
+        "The assistant may appear to be doing ordinary team work while the underlying request runs with a different person's authority. A familiar interface, helpful answer and legitimate project purpose do not establish that the requester should receive every document the connected account can reach. Nor does the creator's willingness to help settle the organization's access rules.",
+        "OWASP explicitly describes identity sharing as a scenario in which an agent gains access on behalf of a user, often its maker, and allows other users to leverage that identity through its tools. Its guidance also describes excessive privilege inheritance and credentials retained in agent context. The important distinction is between sharing a capability and transferring authority without an explicit boundary.",
+        "A dedicated agent identity can make that boundary easier to govern, but a new account name is not sufficient. An overpowered service identity can reproduce the same problem. The team still needs to determine which requesters, resources and operations are permitted together."
+      ]
+    },
+    {
+      "heading": "Inspect the connection before widening the audience",
+      "paragraphs": [
+        "Start with one assistant and one connected system. Ask the service owner to identify the account or token used for a request, the access it carries and whether the requesting colleague's permissions are checked. Distinguish information the assistant can retrieve from actions it can perform. This is a proposed review practice, not an intervention evaluated by OWASP or CoreSentinel.",
+        "Make the intended arrangement explicit. The assistant might act on behalf of each authenticated requester, or use a managed identity with narrowly defined service permissions. Those designs require different checks. Do not assume that an integration labeled shared, enterprise or approved automatically implements the arrangement your team intends.",
+        "Write a short service note stating who may invoke the assistant, which material it may use, what operations it may perform and who owns the connection. Keep credentials out of that note. Its purpose is to explain authority, not expose the secrets that enable it. If the product cannot support the intended boundary, limit the deployment rather than relying on a prompt telling the assistant to be careful.",
+        "Where supported, use task-scoped credentials with an appropriate lifetime. Both OWASP and CoreSentinel recommend short-lived, narrowly scoped credentials. OWASP additionally recommends checking privileged actions against current authorization. A permission check at setup should not be treated as an indefinite guarantee about every later request.",
+        "Test the boundary using harmless example records and accounts with deliberately different access. Can an eligible colleague complete the intended task? Is a request outside that colleague's permitted access denied under the chosen design? Does an unnecessary operation remain unavailable? Inspect the actual authorization behavior with the system owner rather than accepting a reassuring answer from the assistant itself."
+      ]
+    },
+    {
+      "heading": "Make ownership survive the creator's departure",
+      "paragraphs": [
+        "Include a change of ownership in the review. If the original creator changes role or leaves, who maintains the connection, reviews its permissions and withdraws access? A shared assistant should have a managed lifecycle, not depend on an employee's personal credentials remaining active because colleagues have come to rely on the interface.",
+        "Retain only the records needed to understand authorized service activity and investigate problems. Do not collect everyone's full conversations merely to demonstrate that the assistant has an owner. Identity governance should clarify responsibility while respecting the sensitivity of the work flowing through the system.",
+        "The cited guidance does not establish that this review saves time or eliminates security failures. It provides a basis for asking a precise deployment question. Before making an assistant available to more colleagues, establish whether its authority belongs to the requester, the defined service or an individual whose access is being borrowed. Share useful capability deliberately. Do not let convenience decide whose identity comes with it."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "OWASP GenAI Security Project",
+      "title": "GenAI Data Security Best Practices v2.0 - Part 4, resource listing dated December 11, 2026",
+      "url": "https://genai.owasp.org/resource/genai-data-security-best-practices-v2-0-part-4/"
+    },
+    {
+      "publisher": "OWASP GenAI Security Project",
+      "title": "Resources Library: December 11, 2026 listing for Part 4",
+      "url": "https://genai.owasp.org/resources/"
+    },
+    {
+      "publisher": "OWASP GenAI Security Project",
+      "title": "ASI03: Identity and Privilege Abuse",
+      "url": "https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/"
+    },
+    {
+      "publisher": "CoreSentinel",
+      "title": "How to Defend Against Agentic AI Attacks, December 11, 2026",
+      "url": "https://www.coresentinel.com/how-to-defend-against-agentic-ai-attacks/"
+    }
+  ]
+}
