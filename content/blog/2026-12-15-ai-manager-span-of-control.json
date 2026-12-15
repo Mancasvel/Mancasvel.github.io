@@ -1,0 +1,62 @@
+{
+  "id": "ai-manager-span-of-control",
+  "slug": "ai-manager-span-of-control",
+  "language": "en",
+  "title": "AI Assistance Is Not Permission to Widen Every Manager's Team.",
+  "description": "Fresh coverage of Glean's workplace survey links larger management spans with perceived AI fairness. Before adding direct reports, examine the human support that automation cannot establish.",
+  "topic": "Intelligent team management and AI-assisted work",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "readingTime": "5 min read",
+  "heroKicker": "Faster coordination does not establish capacity to manage more people",
+  "sections": [
+    {
+      "heading": "A fairness finding raises a staffing question, not an automation mandate",
+      "paragraphs": [
+        "December 14 coverage in Fortune revisits a finding from Glean's Work AI Index: roughly 44% of the 6,000 workers surveyed said AI was fairer than their human manager. Among employees whose managers had ten or more direct reports, the share reached 50%. Glean's published report confirms both figures and presents the comparison by management span. The timely development is the new coverage, not a survey conducted this week.",
+        "These are reported perceptions, not an objective audit establishing that an algorithm makes fairer employment decisions. Fortune and Glean describe the same research, not two independent studies. The report identifies a self-reported survey of full-time digital workers and explains that its sample differs from the broader working population. Those limits matter before translating the finding into an organizational rule.",
+        "My read: the useful question is whether a manager can still provide dependable human support as their team grows. AI may reduce the effort of assembling updates or organizing information. That does not establish how many people the same manager can coach, understand and represent. Treating faster coordination as automatic permission to widen every management span skips the work that needs a different kind of capacity."
+      ]
+    },
+    {
+      "heading": "Information capacity and relationship capacity are different",
+      "paragraphs": [
+        "Fortune reports that Rebecca Hinds, head of Glean's Work AI Institute, sees AI absorbing coordination and information-synthesis responsibilities. She also cautions against assuming every industry or team benefits from an AI manager. That is a useful distinction: assistance with the administrative part of management does not settle which responsibilities should remain human.",
+        "Consider a hypothetical manager whose assistant prepares a concise weekly project digest. The manager no longer has to collect and combine every update manually. Leadership responds by assigning several additional direct reports. The digest remains readable, so the change initially looks workable. This is an illustration, not an employer case documented by the sources.",
+        "The unresolved question is what happens outside the digest. A colleague needs help interpreting difficult feedback. Another is ready for a development opportunity but unlikely to ask first. Two people need a manager to resolve competing demands. None of these needs is answered merely because the manager can consume a larger summary. Information can become easier to process while the number of relationships requiring attention increases.",
+        "The risk is not that a larger team must fail. It is that the organization evaluates the change against the responsibility AI made easier, while neglecting the responsibilities it did not remove. A dashboard can show clear project status without revealing whether colleagues can obtain thoughtful help. Management span should reflect both kinds of work."
+      ]
+    },
+    {
+      "heading": "Define the human service before changing the reporting structure",
+      "paragraphs": [
+        "Before widening a manager's team, describe what employees should still be able to obtain from that manager. Keep the description concrete: a meaningful development conversation, help resolving a priority conflict, review of consequential feedback and a route to discuss a sensitive concern. This is a proposed management practice, not an intervention evaluated in the survey.",
+        "Then identify what the approved assistant actually removes. Preparing a draft digest may reduce collection work but leave source checking, interpretation and follow-up intact. Name the remaining work rather than assuming the whole responsibility has disappeared. Use permitted example material and ordinary workflow records, not unrestricted access to private conversations.",
+        "Examine the team's demands as well as its headcount. A stable group of experienced colleagues may need a different level of support from a team onboarding several people or navigating changing responsibilities. These are planning considerations, not causal findings from Glean's comparison. The survey does not provide a universal maximum or an ideal number of direct reports.",
+        "If the organization proceeds, make the structural change reviewable. State which human services must remain available, who will examine whether they do and what would trigger reconsideration. Preserve an option to narrow the span or provide additional management support. A staffing decision should not become irreversible simply because the software continues to produce a convincing summary.",
+        "Ask employees about access to help through an appropriate, privacy-respecting channel. A manager's impression that nobody needs more support is insufficient. Silence can have several explanations, and the survey does not establish which applies locally. Avoid requesting personal disclosures merely to demonstrate that the new structure works."
+      ]
+    },
+    {
+      "heading": "Judge the change by support delivered, not summaries consumed",
+      "paragraphs": [
+        "Review whether development conversations occur, priority conflicts receive a usable response and consequential feedback can be discussed with a responsible person. Inspect missed commitments and recurring delays at team level. Do not convert the exercise into a ranking of employees by how often they request attention. Its purpose is to assess the reporting structure, not reward low-maintenance behavior.",
+        "The fairness finding cannot establish that larger spans caused the reported perceptions, or that reducing a span would change them. It also cannot certify AI as unbiased. A consistent automated answer can still be inappropriate. Keep that distinction explicit when someone proposes replacing human judgment on the strength of the headline.",
+        "The practical lesson is to use AI assistance to improve management before assuming it permits less management per person. A manager who receives better information may have more opportunity to listen, coach and resolve difficult questions. Whether that opportunity survives a larger team is a separate decision. Make it deliberately, with the human service in view."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Fortune",
+      "title": "Boss vs. bot: Half of workers with stretched-thin managers say AI is fairer, December 14, 2026",
+      "url": "https://fortune.com/2026/12/14/managers-ai-bosses-what-to-automate-augment-glean-work-ai/"
+    },
+    {
+      "publisher": "Glean Work AI Institute",
+      "title": "Work AI Index 2026: Botsitting, botshitting, and the hidden human labor of AI at work",
+      "url": "https://www.glean.com/work-ai-institute/reports/work-ai-index"
+    }
+  ]
+}
