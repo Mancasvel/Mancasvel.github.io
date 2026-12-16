@@ -1,0 +1,67 @@
+{
+  "id": "technology-decision-boundary",
+  "slug": "technology-decision-boundary",
+  "language": "en",
+  "title": "Decide Which Technology Choices Need a Shared Decision.",
+  "description": "UC Davis's new account of IT governance offers a useful coordination lesson: make the boundary between a team's choice and a shared decision explicit before a tool spreads.",
+  "topic": "Workflow coordination and technology decision visibility",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "readingTime": "5 min read",
+  "heroKicker": "Shared consequences deserve a shared decision route",
+  "sections": [
+    {
+      "heading": "A timely governance account asks where a decision belongs",
+      "paragraphs": [
+        "On December 15, UC Davis published an account of its IT Governance Framework, describing a shared approach to technology choices that reach beyond a single unit. The university's separate governance website confirms the framework's purpose: greater transparency, coordination and accountability across the Davis campus. This is a new explanation of an existing framework, not evidence that a governance rollout has already improved productivity.",
+        "The university presents governance as a way to align technology investments, reduce duplication and give its community a voice. These are stated aims, not measured results. Its governance website also identifies an AI Tool Review Committee responsible for evaluation, approval and oversight of AI technologies. Both documents describe the same institutional initiative, rather than independent tests of its effectiveness.",
+        "My read: the useful team-management lesson is about the boundary of a decision. Before choosing a tool, establish whether its consequences belong entirely to the choosing team or whether other teams must participate. Shared governance should address shared consequences. It should not become a reason to send every ordinary configuration choice into a central queue."
+      ]
+    },
+    {
+      "heading": "A small purchase can create a shared work obligation",
+      "paragraphs": [
+        "Consider a hypothetical design team selecting a new review service. Initially, it uses the service only to discuss its own drafts. Later, it asks engineering, legal and customer support to review material there as well. The subscription still belongs to design, but the workflow no longer does. This is an illustration, not a case reported by UC Davis.",
+        "The other teams may now need accounts, training and a second place to check for requests. A tool that fits one team's work can become a coordination obligation for colleagues who did not choose it. The important change is not necessarily the purchase price or number of users. It is the transfer of responsibility: other people are now expected to rely on the service to perform their work.",
+        "The same question arises when a team proposes making its preferred document system the authoritative home for a shared process. Using a service to prepare an internal draft differs from requiring another unit to retrieve an approved decision there. A local convenience can become a shared dependency without anyone explicitly deciding that the wider arrangement is acceptable.",
+        "Avoid the opposite mistake as well. Different roles can legitimately need different tools. Earlier reporting in The California Aggie describes UC Davis's effort to combine common strategy and coordination with specialized capabilities. That reporting concerns a related IT restructuring, not the December 15 article itself. It reinforces the distinction between shared direction and making every service identical."
+      ]
+    },
+    {
+      "heading": "Write the routing rule before the selection argument",
+      "paragraphs": [
+        "For one proposed technology change, write a short impact note before comparing vendors. State who will use the tool, who must change their work because of it, which shared information or service it touches and who would inherit support if the original team stopped maintaining it. This is a suggested management practice, not an intervention evaluated by the cited sources.",
+        "Separate optional participation from required participation. An invitation to inspect a prototype is not the same as a new obligation to monitor another workspace. Name the point at which colleagues would have to depend on the service. That makes the decision boundary more concrete than a broad instruction to consult stakeholders.",
+        "Then identify the existing route for shared decisions. Depending on the organization, it might involve a service owner, a cross-team operations group or an established technology review body. Do not create another committee merely because a committee appears in the university example. The purpose is to locate accountable authority and affected teams, not imitate an institutional chart.",
+        "Keep the route proportionate. A team choosing a harmless display preference should not need the same process as a team proposing a shared data service. Mandatory security, accessibility and procurement requirements still apply where relevant. Calling a choice local is not permission to bypass those requirements. The routing rule concerns additional coordination, not an exemption from organizational safeguards.",
+        "Record the resulting decision in a place affected colleagues can reach. Include its scope, the reason for the choice, any conditions and the responsible owner. If approval covers only a bounded trial, say so. Otherwise, a later team may interpret a successful experiment as permission to make the service a permanent requirement."
+      ]
+    },
+    {
+      "heading": "Review the boundary, not just the tool",
+      "paragraphs": [
+        "Revisit the impact note when the audience or workflow changes. A service that was genuinely local can acquire shared consequences later. This does not mean the initial choice was wrong. It means the decision now covers different work and deserves the appropriate review before more colleagues become dependent on it.",
+        "Look for requests bouncing between owners, unexpected obligations to check another system and disagreements about where approved work belongs. These are suggested diagnostic questions, not outcomes measured by UC Davis. A review should clarify the arrangement rather than rank employees by their willingness to adopt another application.",
+        "The sources do not establish a universal governance model or promise faster decisions. Their useful contribution is a concrete example of making technology coordination explicit. The practical lesson is to decide who must decide before debating which tool should win. Preserve room for specialized work, while ensuring that one team's convenience does not quietly become everyone else's operating rule."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "UC Davis",
+      "title": "Technology Decisions, Made Together: UC Davis Launches IT Governance Framework, December 15, 2026",
+      "url": "https://www.ucdavis.edu/news/technology-decisions-made-together-uc-davis-launches-it-governance-framework"
+    },
+    {
+      "publisher": "UC Davis Information and Digital Strategy Office",
+      "title": "IT Governance at UC Davis",
+      "url": "https://leadership.ucdavis.edu/information-and-digital-strategy-office/it-governance"
+    },
+    {
+      "publisher": "The California Aggie",
+      "title": "UC Davis announces phased IT restructuring to unify cybersecurity as a campus technology strategy, November 18, 2026",
+      "url": "https://theaggie.org/2026/11/18/uc-davis-phased-it-restructuring-cybersecurity-strategy"
+    }
+  ]
+}
