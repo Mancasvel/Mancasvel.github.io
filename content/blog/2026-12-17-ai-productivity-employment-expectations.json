@@ -1,0 +1,62 @@
+{
+  "id": "ai-productivity-employment-expectations",
+  "slug": "ai-productivity-employment-expectations",
+  "language": "en",
+  "title": "Better AI Output Does Not Settle the Employment Question.",
+  "description": "New Boston Fed research separates expectations about output from expectations about jobs. Teams should evaluate useful AI work without requiring employees to endorse the same employment forecast.",
+  "topic": "Credible AI research and intelligent team management",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "readingTime": "5 min read",
+  "heroKicker": "A useful tool and a reassuring future are different claims",
+  "sections": [
+    {
+      "heading": "People can expect more output and disagree about jobs",
+      "paragraphs": [
+        "On December 16, the Federal Reserve Bank of Boston published AI and the Economy: What Do People Expect? The authors analyze a nationally representative survey of 2,201 consumers administered by Morning Consult in June 2026. It asked about AI's expected effects on output, available jobs and prices over the following year, to June 2027. The publication is new; the responses are not a snapshot of sentiment this week.",
+        "The bank's web publication and full paper both identify two similarly sized groups. Thirteen percent of respondents held expectations consistent with labor augmentation: more output and more available jobs. Fourteen percent expected labor substitution: more output but fewer jobs. Both groups anticipated an output gain, while disagreeing about its employment consequences. These documents describe the same survey, not independent studies.",
+        "These are expectations, not measured economic outcomes or forecasts validated by subsequent events. The authors also state that their views should not be presented as those of the Federal Reserve institutions. My read: the distinction offers a useful management lesson. An employee can recognize a productive application of AI without accepting a reassuring story about what it will mean for employment. Teams should not make those positions mutually exclusive."
+      ]
+    },
+    {
+      "heading": "A successful demonstration answers a narrower question",
+      "paragraphs": [
+        "Consider a hypothetical operations team testing an approved assistant that prepares a first draft of a supplier brief. Colleagues examine the sources, correct the draft and agree that the resulting work is useful. One employee still asks whether automating preparation will eventually reduce demand for their role. This is an illustration, not a workplace case reported in the research.",
+        "Answering with another demonstration misses the question. The demonstration concerns a task. The employee's concern concerns how the organization will respond to a change in that task. More accurate summaries cannot, by themselves, establish a staffing plan, a development opportunity or the future demand for a service. The tool's performance and management's choices require different evidence.",
+        "The opposite mistake is to interpret concern about employment as rejection of the technology. Someone may be willing to test the assistant, identify its limitations and contribute a sound improvement while remaining uncertain about the consequences. That combination is not a contradiction. A team loses useful information if it accepts operational feedback only from people who express enthusiasm about the wider future.",
+        "The survey concerns consumers' macroeconomic expectations, not attitudes within a particular employer. It cannot tell a manager why an individual colleague is cautious. Its contribution is narrower: expecting greater output does not imply expecting more jobs. Applying that distinction to a team is analysis, not a finding about the proposed workplace exercise."
+      ]
+    },
+    {
+      "heading": "Keep task evidence and employment commitments separate",
+      "paragraphs": [
+        "For one AI trial, prepare two short accounts. The first states what the team is testing: the task, the quality standard, the review required and the evidence needed to judge the result. The second states what management has actually decided about the work and what remains undecided. This is a proposed practice, not an intervention evaluated by the authors.",
+        "In the supplier-brief example, the first account might ask whether the assistant produces a source-grounded draft that needs less preparation work without increasing correction. The second might explain whether the trial changes responsibilities, whether any staffing decision has been made and who can answer questions about future changes. Do not invent certainty to make the second account feel as complete as the first.",
+        "Where leadership has made a bounded commitment, describe its scope accurately. A decision not to change staffing during a trial is not a guarantee about every later deployment. Where a decision has not been made, name the responsible decision-maker and the route through which employees will receive an answer. An unresolved question should remain visible rather than disappear behind a productivity presentation.",
+        "Invite feedback about the task separately from questions about employment. Ask what the draft got wrong, what review remained necessary and whether the proposed work arrangement is understandable. Provide an appropriate channel for sensitive concerns without requiring personal disclosures in a group discussion. Participation should mean helping examine the work, not publicly endorsing management's preferred forecast.",
+        "Avoid combining these conversations into one sentiment score. A rating of the tool's usefulness and a view about future job availability concern different things. Recording both as general resistance would obscure the distinction the trial needs to preserve. Use feedback to clarify the work and the decisions around it, not to classify employees by optimism."
+      ]
+    },
+    {
+      "heading": "Do not turn an association into an optimism mandate",
+      "paragraphs": [
+        "The web publication and paper also report that frequent AI use was associated with more optimistic expectations about labor augmentation in their regression analysis. That relationship does not establish that requiring more use will cause people to feel secure, or that cautious employees simply need more exposure. It is not evidence for treating enthusiasm as a performance requirement.",
+        "The research cannot establish whether this proposed separation improves trust, productivity or retention. Those outcomes would need their own evidence. What it does support is a more precise reading of AI expectations: beliefs about output and beliefs about employment can move in different directions.",
+        "The practical lesson is to evaluate the assistant honestly and discuss organizational choices honestly. A good trial can establish that a particular task works better. It cannot resolve every consequence of adopting the tool. Let employees contribute to better work without asking them to sign up to the same prediction about their future."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Federal Reserve Bank of Boston",
+      "title": "AI and the Economy: What Do People Expect?, web publication, December 16, 2026",
+      "url": "https://www.bostonfed.org/publications/current-policy-perspectives/2026/ai-and-economy-what-do-people-expect.aspx"
+    },
+    {
+      "publisher": "Federal Reserve Bank of Boston, Current Policy Perspectives 26-12",
+      "title": "AI and the Economy: What Do People Expect?, full research paper, December 16, 2026",
+      "url": "https://www.bostonfed.org/-/media/Documents/Workingpapers/PDF/2026/CPP2612.pdf"
+    }
+  ]
+}
