@@ -1,0 +1,62 @@
+{
+  "id": "ai-dictation-commitment-fidelity",
+  "slug": "ai-dictation-commitment-fidelity",
+  "language": "en",
+  "title": "AI Dictation Should Preserve Your Commitments, Not Just Clean Up Your Words.",
+  "description": "Claude's new quick write beta brings AI-assisted dictation into other desktop apps. For async teams, the useful test is whether polished text preserves the commitment its author intended.",
+  "topic": "Async communication design and emerging workplace tools",
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "readingTime": "5 min read",
+  "heroKicker": "Review the promise, not just the prose",
+  "sections": [
+    {
+      "heading": "Dictation is becoming an editing step inside the work",
+      "paragraphs": [
+        "On December 17, Anthropic introduced quick write in beta for the Claude desktop app. Its announcement and coverage in MacRumors describe shortcuts that let users dictate into almost any desktop app or website, or ask Claude to help with wording. The feature works on Mac, Windows and Linux. Text appears where the user is writing, rather than requiring a separate copy from a chat window.",
+        "This is not simply a microphone replacing a keyboard. Anthropic says Claude can tidy spoken corrections, draft a reply from an instruction and revise selected text. Its example turns a proposed meeting time followed by a correction into a single revised time. MacRumors reports the same distinction between direct dictation and assistance with wording or tone. These are descriptions of a product capability, not evidence of improved team productivity.",
+        "My read: the important workplace question is whether the resulting message preserves what the author meant to commit to. A cleaner sentence can make an update easier to read. It can also make a tentative offer look settled if an important condition disappears. Teams evaluating AI dictation should examine that boundary before treating smoother prose as successful communication."
+      ]
+    },
+    {
+      "heading": "A readable message can still make the wrong promise",
+      "paragraphs": [
+        "Consider a hypothetical analyst dictating a project update: the draft can be ready Friday if the source data arrives Thursday, but publication still needs approval. An editing assistant might make the wording shorter and more natural. The useful result must preserve the dependency, the distinction between drafting and publishing, and the approval requirement. This is an illustration, not a failure documented in the launch reporting.",
+        "If the final message instead says the report will be published Friday, the issue is not an awkward transcription. It is a changed work obligation. A colleague could reserve review time, communicate a delivery date or make another decision based on a promise the analyst did not intend. The sentence might be grammatically excellent while being operationally wrong.",
+        "That is why spelling accuracy is too narrow an acceptance test for assisted dictation. Names and dates matter, but so do conditions, ownership, scope and authorization. An assistant that changes tone should not quietly change who is responsible, which version is being discussed or whether a proposal has become a decision.",
+        "The sources do not establish how often such changes occur. They do establish that the feature does more than reproduce speech. The proposed risk follows from using an editing capability for messages that coordinate work. It deserves a practical test, not an assumption that every polished rewrite is unreliable."
+      ]
+    },
+    {
+      "heading": "Test meaning with ordinary messages before expanding use",
+      "paragraphs": [
+        "Start with harmless example updates that resemble the team's actual communication. Include a self-correction, a conditional delivery date, an unapproved proposal and a handoff with a named owner. Write down the intended meaning before trying the tool. This is a suggested evaluation practice, not an intervention assessed by Anthropic or the reporting.",
+        "Compare the output against that meaning, rather than against a preferred writing style. Did the corrected time survive? Is the dependency still explicit? Can the recipient tell whether they are receiving a draft or an approved result? Does the message ask for the action the author intended? A shorter update is useful only if it remains the same update.",
+        "Separate capture from editorial assistance in the trial. Dictating a sentence and asking a model to compose a response involve different amounts of interpretation. Use the appropriate mode for the task, then inspect the result. Do not assume that a request to make something friendlier is merely cosmetic when the message concerns a deadline, refusal or exception.",
+        "Keep the final review proportionate. For a routine message, check the promise-bearing parts: owner, action, timing, dependency and approval status. For a consequential external commitment, use the organization's existing review requirements. Dictation should not create a route around those requirements simply because the text appears directly in the destination app.",
+        "The launch lists quick write for Free, Pro, Max and Ultra plans. Availability through an individual's subscription is not an organizational deployment decision. Check the permitted account, application and data before using it for company work. A product announcement tells you what can be tried; your work rules determine what may be shared."
+      ]
+    },
+    {
+      "heading": "Keep the trial bounded and the author responsible",
+      "paragraphs": [
+        "Privacy belongs in the evaluation too. Anthropic says quick write listens while the shortcut is held and does not store audio, but saves requests and cleaned-up dictations as text. MacRumors confirms that distinction and reports the stated exception allowing material flagged for safety review to be used for training. No stored audio does not mean no retained content. Use non-sensitive examples until the relevant handling rules are understood.",
+        "Review the trial through messages and recipient interpretation, not rankings of who dictates most. Ask whether a colleague understood the intended next step and whether the author needed to repair the commitment after sending. Those are proposed checks, not benefits demonstrated by the launch sources.",
+        "AI-assisted dictation may offer a convenient way to produce written communication. The daily operating lesson is narrower: when software improves the wording, the author still needs to verify the obligation. Adopt a tool for easier expression only when the finished message remains faithful to the work you intended."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Anthropic",
+      "title": "Talk instead of type with Claude in more apps and languages, December 17, 2026",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
+    {
+      "publisher": "MacRumors",
+      "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation, December 17, 2026",
+      "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
+    }
+  ]
+}
