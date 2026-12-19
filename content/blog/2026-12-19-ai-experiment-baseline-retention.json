@@ -1,0 +1,63 @@
+{
+  "id": "ai-experiment-baseline-retention",
+  "slug": "ai-experiment-baseline-retention",
+  "language": "en",
+  "title": "A Useful AI Experiment Can End With Keeping What You Already Have.",
+  "description": "Google Research's new Model Specializer account includes a baseline retention rule. Teams should make no change a legitimate experiment outcome, while keeping unsuccessful attempts visible.",
+  "topic": "Emerging AI research and thoughtful team metrics",
+  "published": "2026-12-19",
+  "updated": "2026-12-19",
+  "readingTime": "5 min read",
+  "heroKicker": "Keep the better result, report the whole experiment",
+  "sections": [
+    {
+      "heading": "An experimental system includes permission not to improve",
+      "paragraphs": [
+        "On December 18, Google Research published an account of Model Specializer, an experimental agentic system for adapting language models to specialized tasks. Its blog and accompanying research paper describe a workflow that checks data, evaluates an untuned model and then attempts fine-tuning or prompt optimization. The timely development is the new research account, not a generally available workplace product.",
+        "One detail deserves attention beyond the performance headline. The system retains the untuned baseline when the optimized model performs worse. The paper describes evaluating both on the same held-out test split, then applying a baseline retention rule. A completed tuning attempt does not automatically become the model the user keeps.",
+        "Both sources report improved held-out performance in 76% of runs across five primary tasks. These are researcher-reported results from a simplified simulated environment, not evidence that the system improves ordinary workplace projects at that rate. The blog and paper describe the same research, rather than independent replications.",
+        "My read: the useful management lesson is to make no change a legitimate outcome of an AI experiment. A team can complete a sound comparison and decide that its existing setup remains preferable. That is different from failing to do the work. It is also different from claiming the attempted improvement succeeded."
+      ]
+    },
+    {
+      "heading": "The selected result and the attempted result are different records",
+      "paragraphs": [
+        "The paper makes an important reporting distinction visible. Its retention rule floors the effective performance gain at zero when the attempted optimization underperforms. That describes the result available after choosing to keep the baseline. It does not mean every attempted optimization avoided deterioration. A selection safeguard and the performance of the candidate are different things.",
+        "Consider a hypothetical operations team testing a revised AI prompt for classifying incoming requests. The candidate handles familiar requests well but misroutes examples that the current prompt handles correctly. The team keeps the current prompt. This is an illustration, not a workplace case documented in the research.",
+        "The selected workflow has not changed, but the experiment has produced useful information. The new instruction did not satisfy the team's standard, and the problematic examples can inform a later proposal. Reporting only that the retained workflow did not get worse would conceal why the candidate was rejected. Reporting the whole exercise as a failure would conceal the value of rejecting it.",
+        "This matters when leaders review a portfolio of AI trials. A dashboard of selected results can look reassuring while revealing little about how often proposed changes disappoint. Conversely, a requirement that every trial produce a deployment can reward persistence after the evidence stops supporting the candidate. Neither approach distinguishes disciplined selection from successful improvement."
+      ]
+    },
+    {
+      "heading": "Agree on the retention decision before running the comparison",
+      "paragraphs": [
+        "For one bounded trial, name the current setup, the candidate change and the evidence needed to choose between them. Preserve a usable copy of the current configuration. State who can approve a replacement and which existing work requirements still apply. These are proposed team practices, not interventions evaluated by the researchers.",
+        "Use comparable examples and the same acceptance criteria for both versions. In the routing illustration, include the kinds of requests that matter to the actual service, not only examples selected to demonstrate the new prompt. Keep sensitive material within approved systems. A convenient experiment is not permission to move workplace records into an unapproved account.",
+        "Record the candidate's result before recording the selection. A concise experiment note can state what changed, how it was compared, where it helped or hurt, and whether the team retained or replaced the baseline. Keep uncertainty explicit when the comparison is too limited to support a conclusion. Insufficient evidence should not be rewritten as either success or proof of failure.",
+        "Define what would justify further work. Perhaps a specific defect can be corrected and retested; perhaps the proposed approach does not merit another round. Do not let an unsuccessful comparison create an indefinite obligation to keep optimizing. The decision should reflect the task and available resources, not the desire to make the original proposal look right.",
+        "Keeping the baseline is not an argument that the baseline is excellent. It may remain unsuitable for a consequential use, even if the candidate is worse. Retention answers a relative selection question. Whether either version meets the organization's requirements is a separate check, and an unacceptable current setup may need to be suspended rather than defended."
+      ]
+    },
+    {
+      "heading": "Measure experiments without requiring a positive ending",
+      "paragraphs": [
+        "Review attempted changes and adopted changes separately. Ask whether comparisons were completed, whether their evidence was inspectable and whether the selection followed the stated criteria. Examine adoption when it occurs, but do not make the number of replacements the sole measure of useful experimentation. These checks concern the process, not employee enthusiasm for AI.",
+        "The research does not establish that this proposed reporting practice improves productivity or saves money. Google also cautions that prospective studies are needed to assess real-world usability. A simulated benchmark comparison cannot certify a deployment, and selecting a better observed score cannot guarantee better future performance.",
+        "The narrower lesson is still valuable: an experiment needs an honest route back to what already works. Let the team retain the baseline without hiding the candidate's shortcomings or treating the decision as wasted effort. The objective is to choose a defensible work setup, not to manufacture an improvement for every experiment summary."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Google Research",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer, December 18, 2026",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+    },
+    {
+      "publisher": "Model Specializer researchers, via arXiv",
+      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning, full paper, revised December 17, 2026",
+      "url": "https://arxiv.org/html/2612.25603v2"
+    }
+  ]
+}
