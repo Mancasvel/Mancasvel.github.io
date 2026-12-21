@@ -1,0 +1,67 @@
+{
+  "id": "team-work-completion-types",
+  "slug": "team-work-completion-types",
+  "language": "en",
+  "title": "A Closed Ticket Is Not the Same Kind of Progress Every Time.",
+  "description": "Asana's new service-management guide separates incidents, requests, problems and changes. Team metrics should preserve those different meanings of completion instead of treating every closed item as equivalent progress.",
+  "topic": "Thoughtful team metrics and workflow design",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "readingTime": "5 min read",
+  "heroKicker": "Define the finish before counting the work",
+  "sections": [
+    {
+      "heading": "Four work types, four different purposes",
+      "paragraphs": [
+        "On December 18, Asana published a service-management guide distinguishing incidents, service requests, problems and changes. Its article and blog index confirm the publication date. The timely development is a new explanation of established practices, not the invention of a new management framework or evidence from a workplace experiment.",
+        "The guide separates restoring an interrupted service, fulfilling a standard request, investigating an underlying cause and modifying a service while managing risk. Cornell University's IT service-management guidance independently describes the same classifications: an incident is an unplanned interruption or reduction in service quality; a problem is the cause or potential cause of incidents; a change can affect an IT service. A service request asks for information, advice or access.",
+        "These sources describe operational categories, not measured productivity gains. My read: they expose a useful weakness in team reporting. A closed item does not always represent the same kind of progress. Before counting completion, a manager needs to know what obligation the item was supposed to satisfy. Otherwise, a tidy dashboard can combine fundamentally different outcomes."
+      ]
+    },
+    {
+      "heading": "Restored service and resolved cause are different finishes",
+      "paragraphs": [
+        "Consider a hypothetical internal support team. An employee loses access to a reporting application. Support applies a workaround and the employee can work again. A separate investigation examines why access failed, while a proposed configuration change awaits review. This is an illustration, not a case reported by Asana or Cornell.",
+        "The immediate interruption may be resolved even though the underlying cause remains open. Cornell explicitly notes that an incident can be resolved with a workaround when a permanent or immediate fix is unavailable. Asana likewise distinguishes restoring service from investigating the cause and implementing a change. Closing the incident is not necessarily dishonest. Treating that closure as proof that all related work is finished would be.",
+        "The reverse mistake is to keep every record open until a permanent correction arrives. That can obscure the useful fact that the employee has recovered access. It also makes an incident's elapsed time answer two questions at once: how long the interruption lasted and how long the wider investigation took. Neither becomes clearer by forcing them into one status.",
+        "A new access request has another finish. The employee needs the agreed access delivered, not an explanation for a failure that never occurred. Counting that request alongside a restored outage may be useful for workload accounting. It is not enough to establish that the team improved the same outcome in both cases."
+      ]
+    },
+    {
+      "heading": "Give completion a meaning before giving it a metric",
+      "paragraphs": [
+        "For one service queue, write a short completion definition for each kind of work. State what must be true, what evidence confirms it and where any remaining obligation belongs. This is a proposed reporting practice, not an intervention evaluated by the cited sources.",
+        "For an incident, the definition might concern restoration of the affected service, with any workaround made explicit. For a request, it might concern delivery of the approved service. For an investigation, record the conclusion reached and unresolved uncertainty rather than demanding that every inquiry discover a definitive cause. For a change, distinguish authorization from implementation and the checks required afterwards.",
+        "Keep related records connected. The restored-access item should point to the investigation, and the investigation should point to any proposed corrective change. The links preserve the remaining work without misrepresenting the immediate recovery. Both Asana's guide and Cornell's classifications support the distinction between repair, investigation and modification; the specific reporting design here is analysis.",
+        "Read time measures against those definitions. Time to restore service, time to fulfill a request and time to implement an approved change have different start and finish conditions. State those conditions beside the measure. A shorter interval is not automatically better if it reflects a changed definition or a missing required check.",
+        "Retain an overall count when it serves a real purpose, such as estimating intake or staffing a queue. But accompany it with the composition of the work and the outcomes that matter. Do not rank colleagues through a single closure total that rewards whichever work is easiest to finish. The proposed safeguard is simple: explain the unit before drawing a performance conclusion from it."
+      ]
+    },
+    {
+      "heading": "Make remaining work visible without denying real progress",
+      "paragraphs": [
+        "This distinction need not turn every small team into a formal service-management organization. A shared list can carry a work type, a clear finish condition and a link to related follow-up. Use established security, approval and service obligations where they apply. The point is not to add a new administrative layer to every task.",
+        "Review a few completed items with the people receiving the service. Can they tell what was delivered? Can the team identify what remains unresolved? Does the report distinguish an implemented change from a proposal that has merely been approved? These are suggested checks, not benefits demonstrated by the publications.",
+        "The useful management lesson is to recognize progress precisely. Restoring work deserves recognition even when investigation continues. Discovering a cause is valuable even when implementation is still pending. A closure count becomes more credible when it preserves those differences, rather than asking one green status to explain the whole job."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Asana",
+      "title": "Incident vs. Service Request vs. Problem vs. Change: What's the Difference?, December 18, 2026",
+      "url": "https://asana.com/inside-asana/incident-vs-service-request-problem-change"
+    },
+    {
+      "publisher": "Cornell University, IT@Cornell",
+      "title": "Incident, Request, Problem, Change",
+      "url": "https://it.cornell.edu/service-management/incident-request-problem-change"
+    },
+    {
+      "publisher": "Asana",
+      "title": "Asana Blog, index confirming the guide's December 18, 2026 publication date",
+      "url": "https://asana.com/inside-asana"
+    }
+  ]
+}
