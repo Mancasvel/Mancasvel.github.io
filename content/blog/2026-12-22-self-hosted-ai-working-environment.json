@@ -1,0 +1,66 @@
+{
+  "id": "self-hosted-ai-working-environment",
+  "slug": "self-hosted-ai-working-environment",
+  "language": "en",
+  "title": "Self-Hosted AI Needs a Deliberately Small Working Environment.",
+  "description": "Pi Roam's public alpha puts multiplayer AI applications on user-controlled hardware. Its explicit sandboxing limit highlights a practical distinction: owning the host is not the same as containing the agent.",
+  "topic": "Privacy in workplace AI and emerging tools",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "readingTime": "5 min read",
+  "heroKicker": "Own the host, limit the working environment",
+  "sections": [
+    {
+      "heading": "A local host answers only part of the control question",
+      "paragraphs": [
+        "On December 21, Earendil released Pi Roam in public alpha. The company's announcement and TechCrunch's reporting describe an open-source platform where multiple people can build, share and run agentic applications. It runs on hardware controlled by its users and can be reached through desktop and browser interfaces. This is a new experimental product, not evidence that self-hosted AI has already improved workplace productivity.",
+        "The technical announcement makes a consequential limitation unusually clear: Roam does not yet ship sandboxing. Agents run with full access to the machines they work on. Roles control what agents can do with objects inside Roam, not what they can do in a shell. Unite.AI's coverage also reports that same distinction and the absence of sandboxing in the alpha.",
+        "My read: teams should evaluate self-hosted AI through the working environment it can reach, not simply the address where it runs. Owning the computer gives an organization a place to apply controls. It does not establish that those controls exist, or that the agent's practical reach matches its assignment. The useful adoption question is what else shares that environment."
+      ]
+    },
+    {
+      "heading": "A small assignment can arrive in a large environment",
+      "paragraphs": [
+        "Consider a hypothetical team trying an agent to build a simple project board from synthetic tasks. The assignment is narrow. The employee's everyday workstation is not: it may also contain client files, development credentials, synchronized folders and connections to other services. Those are possible environmental dependencies, not an incident documented in the launch reporting.",
+        "A request to work only on the demonstration does not, by itself, remove those resources. Nor does an application role necessarily constrain execution outside that application's own permission system. Roam's explicit warning makes the difference concrete. The interface can offer a bounded collaboration experience while the underlying agent still operates in an environment with broader access.",
+        "This is not a claim that Roam has leaked information or that every self-hosted tool has the same architecture. The sources establish a capability boundary, not a recorded breach. The management implication is narrower: do not use an employee's ordinary working environment as the default container for an experiment whose limits you have not established.",
+        "Local deployment also should not become shorthand for a complete privacy assessment. Where software runs, which resources it can access and how connected services handle information are separate questions. The launch sources do not establish that every possible model connection processes data locally. A team needs to inspect its chosen configuration rather than infer a data-handling promise from the hosting label."
+      ]
+    },
+    {
+      "heading": "Prepare the environment before inviting the team",
+      "paragraphs": [
+        "For an exploratory trial, define a deliberately small environment around the task. Use synthetic inputs, a separate test setup and only the connections genuinely needed for the demonstration. Do not attach production credentials or confidential records simply to make the experience more realistic. These are proposed evaluation practices, not safeguards that the alpha announcement certifies.",
+        "Ask the responsible technical team to establish the actual boundary. A separate directory is not automatically isolation. A dedicated machine or virtual environment still needs examination of its accounts, mounted storage, network access and available credentials. The right configuration depends on the tool and the organization's requirements. The aim is to avoid making unrelated workplace resources part of the experiment.",
+        "Write the intended scope in ordinary language: the agent may create this demonstration artifact using these sample inputs, and the trial does not require access to the wider business. Then compare that statement with the actual environment. If the technical setup cannot support the intended restriction, reduce the experiment or postpone it. A reassuring instruction is not a substitute for an enforceable limit.",
+        "For multiplayer use, examine participation and execution separately. Who can join the session or change an application is one review. What the agent can reach when it executes work is another. Earendil and Unite.AI explicitly distinguish in-app roles from shell access. Do not let a successful demonstration of participant permissions stand in for a test of the underlying working environment."
+      ]
+    },
+    {
+      "heading": "Judge the boundary before judging the convenience",
+      "paragraphs": [
+        "A bounded trial should answer whether the intended work can be completed without expanding access beyond its purpose. Inspect the configuration and relevant execution evidence with the technical owner. Use harmless examples to check where restrictions hold, and stop if the test requires resources outside its approved scope. Do not turn employees' personal workstations into a convenient security experiment.",
+        "Keep the evaluation proportionate. The product's ability to build applications together may be worth exploring, but convenience does not justify treating an alpha as an approved production environment. The absence of a failure during a short trial is not proof of containment, just as a feature announcement is not proof of business value.",
+        "Self-hosting can be a meaningful choice without becoming a blanket assurance. The practical lesson from this launch is to keep ownership and containment distinct. Give an experimental agent a working environment no larger than the trial requires, and verify that boundary before asking colleagues to rely on the result."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Earendil",
+      "title": "Pi Goes Roaming, technical announcement, December 21, 2026",
+      "url": "https://earendil.com/posts/pi-roam/"
+    },
+    {
+      "publisher": "Unite.AI",
+      "title": "Earendil Releases Open-Source Pi Roam Alpha for Multiplayer AI Apps, December 21, 2026; AI-generated reporting reviewed by its editorial team",
+      "url": "https://www.unite.ai/earendil-releases-open-source-pi-roam-alpha-for-multiplayer-ai-apps/"
+    },
+    {
+      "publisher": "TechCrunch",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system, December 21, 2026",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    }
+  ]
+}
