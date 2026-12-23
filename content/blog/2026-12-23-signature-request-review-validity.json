@@ -1,0 +1,61 @@
+{
+  "id": "signature-request-review-validity",
+  "slug": "signature-request-review-validity",
+  "language": "en",
+  "title": "An Editable Signature Request Needs a Fresh Review Decision.",
+  "description": "Egnyte's new in-progress signature editing separates keeping a request alive from keeping its review valid. Teams should decide which changes require renewed internal approval before the signing process continues.",
+  "topic": "Workflow coordination and decision visibility",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": "5 min read",
+  "heroKicker": "Keep the request, reconsider the review",
+  "sections": [
+    {
+      "heading": "The request can continue while its contents change",
+      "paragraphs": [
+        "Egnyte's December 21 Web UI release notes introduce editing of recipients, documents and signing fields in ongoing signature requests. Its accompanying Edit a Signature Request guide describes the same capability. Senders can change an in-progress request without canceling it and creating another one. Both documents identify Egnyte Sign as part of the PDF File Handler Add-On. This is a newly documented workflow feature, not a study of team productivity.",
+        "The flexibility has limits. The release notes allow adding or removing signers who have not yet signed, and restrict document changes to before any signer has taken action. The guide likewise says document modification is unavailable once a signer has completed their part, and fields cannot be modified for completed signers. These are vendor documents from the same product, not independent evaluations. Teams should check the applicable restrictions rather than assume every open request remains fully editable.",
+        "My read: the useful management question sits before the signature itself. If colleagues reviewed a particular document package, which later changes leave that review usable? Keeping a request in progress does not establish that its current contents still match the material approved internally. The workflow needs a way to distinguish continuity of the request from continuity of the review."
+      ]
+    },
+    {
+      "heading": "Internal approval belongs to a defined package",
+      "paragraphs": [
+        "Consider a hypothetical operations team sending a supplier agreement for signature. Finance has reviewed the price, the delivery owner has reviewed the dates, and the sender notices a missing attachment after dispatch. The software permits a correction within its rules. But whether the package needs another internal review depends on what the attachment changes. This is an illustration, not an incident reported by Egnyte.",
+        "An administrative correction and a revised commercial obligation are not the same event. Replacing an incorrect contact detail may leave the substance unchanged. Replacing an attachment containing delivery conditions may affect the reason colleagues approved the package. The ability to make either edit through one interface should not make their approval consequences identical.",
+        "Nor should every edit automatically restart every review. That would turn useful flexibility into another coordination queue. A reviewer who checked a billing detail does not necessarily need to revisit an unrelated formatting correction. The practical objective is selective revalidation: identify the changed material, determine which previous judgments it touches and obtain the necessary review before continuing.",
+        "Separate these internal judgments from the legal effect of signatures. The cited documents explain product behavior. They do not determine whether a particular agreement remains enforceable or satisfies an organization's approval obligations. Use the organization's established legal, procurement and authorization processes where applicable."
+      ]
+    },
+    {
+      "heading": "Make the change reviewable without reconstructing the whole request",
+      "paragraphs": [
+        "For a recurring signing workflow, define a short change rule alongside the original approval process. State which corrections the sender may make directly and which changes require the relevant owner to review again. Base that distinction on the work and existing obligations, not merely on which editing controls the tool exposes. This is a proposed practice, not a benefit measured by the release.",
+        "Connect the original internal review to identifiable material. A colleague should be able to tell which document version, attachments and relevant recipient arrangement they examined. A statement such as approved for signature is harder to interpret if the package can later change without a corresponding review record. Use the approved repository rather than distributing extra confidential copies for convenience.",
+        "When a material change occurs, give the affected reviewer a concise difference note: what changed, why it changed and what decision is needed now. Link the current package and the earlier reviewed material. Do not ask someone to infer the change by comparing an entire email history. For asynchronous teams, the note supplies the specific question that makes another meeting unnecessary when written review is sufficient.",
+        "Record the resulting judgment separately from the edit itself. A saved change establishes that someone altered the request. It does not establish that the responsible colleague accepted the new obligation. The review record should make clear whether approval still applies, applies with conditions or needs to be withheld while a question is resolved. Avoid treating silence as renewed approval unless an established process explicitly permits it."
+      ]
+    },
+    {
+      "heading": "Evaluate continuity, not just fewer restarts",
+      "paragraphs": [
+        "A useful trial can examine a few harmless example corrections. Can the sender identify which review is affected? Can the reviewer reach the changed material? Can a colleague distinguish the current package from the one previously approved? These are suggested checks of the team's process, not claims about Egnyte's measured performance.",
+        "Fewer canceled requests may be convenient, but that count alone cannot establish better coordination. A request that stays open while its approval basis becomes unclear has preserved an identifier, not necessarily a sound decision. Conversely, renewed review can be appropriate work rather than avoidable delay.",
+        "The lesson is to preserve workflow continuity without pretending that judgment transfers automatically. Let the tool keep an eligible request alive. Let the relevant people decide whether their earlier review survives the change. Editing becomes genuinely useful when the team can continue without losing track of what it actually approved."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Egnyte Helpdesk",
+      "title": "Web UI - Edit Recipients, Documents, and Signing Fields in Ongoing Egnyte Sign Requests, release notes dated December 21, 2026",
+      "url": "https://helpdesk.egnyte.com/hc/en-us/articles/51335231129357-Web-UI-Edit-Recipients-Documents-and-Signing-Fields-in-Ongoing-Egnyte-Sign-Requests"
+    },
+    {
+      "publisher": "Egnyte Helpdesk",
+      "title": "Edit a Signature Request, accompanying product guide",
+      "url": "https://helpdesk.egnyte.com/hc/en-us/articles/49308825659277"
+    }
+  ]
+}
