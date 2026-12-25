@@ -1,0 +1,60 @@
+{
+  "id": "shared-work-link-handoff",
+  "slug": "shared-work-link-handoff",
+  "language": "en",
+  "title": "A Shared Work Link Is Part of the Handoff.",
+  "description": "Base44's new redirects preserve links after a published app changes address. For async teams, the useful lesson is to maintain the route to the work, not just the work itself.",
+  "topic": "Async work and workflow coordination",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": "5 min read",
+  "heroKicker": "Maintain the route to the work",
+  "sections": [
+    {
+      "heading": "A small release addresses an ordinary coordination problem",
+      "paragraphs": [
+        "Base44's December 24 product changelog announces automatic redirects when a published app's built-in Base44 URL changes. Someone opening one of the app's last five URLs is sent to the same page at the new address. The accompanying domain guide confirms both that behavior and that other apps cannot use those retained addresses. This is a newly documented product capability, not evidence from a workplace productivity study.",
+        "Both sources come from Base44. They establish the vendor's documented behavior, not an independent test of reliability. The announcement concerns published apps and their built-in addresses. It should not be read as a universal promise about every link, every hosting service or every future rename.",
+        "My read: a work link is part of the handoff, not incidental packaging. A colleague receiving an assignment needs a usable route to its materials. Preserving the artifact while breaking that route can leave the work technically available but practically dependent on someone answering another message. Address maintenance belongs in workflow design."
+      ]
+    },
+    {
+      "heading": "The recipient should not have to reconstruct the route",
+      "paragraphs": [
+        "Consider a hypothetical operations team using a small internal app to collect supplier requests. Its address appears in an onboarding checklist, a saved message and a recurring task description. The creator renames the app to better reflect its purpose. The records still exist, but colleagues using an older reference may no longer know where to begin. This is an illustration, not an incident reported by Base44.",
+        "Without a maintained route, the recipient has several possible responses: search the workspace, ask the creator, use a remembered alternative or postpone the request. None is part of the original assignment. In an asynchronous team, asking may also require waiting until the person who remembers the change returns. That is a possible coordination cost, not a measured result from the release.",
+        "Base44's same-page redirect is relevant here because a general homepage is not necessarily the intended destination. A link to a particular part of an app carries more context than the app's name alone. The documented feature preserves that page destination when an eligible published address changes. It does not establish that the page's instructions are current or that the recipient has the necessary access.",
+        "Those distinctions matter. Reachability, permission and usefulness are separate checks. A successful redirect can repair an address without repairing a confusing form. A correct page can still be inaccessible to the intended colleague. The handoff is complete only when its recipient can reach and use the right material under the team's established access rules."
+      ]
+    },
+    {
+      "heading": "Treat an address change as a small workflow change",
+      "paragraphs": [
+        "Before changing the address of a shared work tool, identify the references that people actively rely on. Start with the instructions for the task: the onboarding guide, recurring request template and shared workspace entry. There is no need to inspect every historical conversation. The aim is to maintain the important entry points, not conduct a perfect census of old links. This is a proposed practice, not a requirement in Base44's announcement.",
+        "Name a current reference that the team can maintain. For a recurring process, that might be a short workspace page explaining what the app is for and linking to its current destination. Assign maintenance to a role rather than relying on the original creator's memory. Such a page is useful only if it stays easy to find and does not become another unnecessary stop for routine work.",
+        "Use available redirects as a bridge, then update the live instructions. Base44 documents retention of the last five published URLs, which is a bounded history rather than an unlimited archive. That is enough reason not to treat automatic redirection as a substitute for maintaining current references. The product handles eligible old addresses; the team remains responsible for the instructions it continues to distribute.",
+        "Test the change from the recipient's position. Open a harmless example of an old link, confirm the destination page and check access using an appropriately authorized account. Do not broaden permissions merely to make the test pass. Then inspect the task instructions: can someone tell what to do once they arrive? A technically working link is necessary, but it is not the whole workflow."
+      ]
+    },
+    {
+      "heading": "Make the handoff durable without adding bureaucracy",
+      "paragraphs": [
+        "Keep the practice proportionate. A personal experiment does not need the same maintenance process as a shared intake tool. Concentrate on routes that support recurring work or commitments to other people. When a change affects those routes, update the current reference and briefly explain what changed to the relevant colleagues.",
+        "The sources do not show that redirects reduce interruptions or improve delivery time. Those remain outcomes a team could examine through its own experience. The narrower lesson is already useful: collaboration depends on the paths people use to reach the work. Preserve those paths deliberately, so a routine rename does not make the tool's creator the team's navigation system."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Base44 Support Documentation",
+      "title": "Product changelog: Old app URLs redirect to your new one, December 24, 2026",
+      "url": "https://docs.base44.com/changelog/product"
+    },
+    {
+      "publisher": "Base44 Support Documentation",
+      "title": "Using domains: Changing your Base44 app URL, accompanying product guide",
+      "url": "https://docs.base44.com/Setting-up-your-app/Setting-up-your-custom-domain#changing-your-base44-app-url"
+    }
+  ]
+}
