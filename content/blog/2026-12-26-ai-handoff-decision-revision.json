@@ -1,0 +1,66 @@
+{
+  "id": "ai-handoff-decision-revision",
+  "slug": "ai-handoff-decision-revision",
+  "language": "en",
+  "title": "Your AI Can Wait Correctly and Still Fail the Next Decision.",
+  "description": "New research on AI agent handoffs shows why a correct decision to wait is an incomplete test. Teams should check whether an inherited judgment changes when the evidence does.",
+  "topic": "Human-in-the-loop AI and decision design",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": "5 min read",
+  "heroKicker": "Test the reason to change course",
+  "sections": [
+    {
+      "heading": "A correct answer can conceal the wrong reason",
+      "paragraphs": [
+        "A Shenzhen University preprint submitted to arXiv on December 24 examines how natural-language handoffs reshape work between AI agents. AI Weekly covered it on December 25. Across 360 tasks from six public corpora, the researchers evaluated 1,440 single-step handoffs. Decisions reversed in 29.0% of those comparisons. Some reversals corrected earlier errors, but 218 introduced new errors. These are experimental results, not a failure rate for workplace AI generally.",
+        "The paper and the reporting distinguish remembering information from preserving judgment. Even when all queried topics remained recoverable, agents reversed 32.7% of their full-record decisions. That measure does not mean every relevant detail survived, and a reversal is not automatically a mistake. It does show why checking whether a summary mentions the right subjects cannot establish that the next agent will act appropriately.",
+        "The more useful management question concerns what happens next. The paper describes an inherited judgment that correctly supports waiting, but can continue to support waiting after the evidence warrants action. My read: a successful demonstration at one moment is not enough. Teams should test whether an AI-assisted decision remains responsive to the reason it was conditional."
+      ]
+    },
+    {
+      "heading": "Separate the current decision from its release condition",
+      "paragraphs": [
+        "Consider a hypothetical team preparing a customer-facing software change. Release must wait until a required payment test passes. A documentation improvement is desirable but not a release condition. An agent summarizes both as unfinished work, and another recommends waiting. For the moment, that recommendation is correct. This is an illustration of the problem, not a workplace incident reported by the sources.",
+        "After the payment test passes, the documentation improvement remains open. If the second agent still treats every unfinished item as a blocker, it may continue recommending delay. The original answer looked responsible, but its reasoning did not preserve the distinction the team needed. A list of outstanding work became a substitute for the actual release rule.",
+        "The opposite mistake is possible too. A summary can preserve the test's name while weakening a requirement into a preference. The agent may then recommend proceeding after partial progress. Both mistakes arise from the relationship between evidence and action, not simply from whether a sentence is readable or a topic is mentioned.",
+        "For consequential work, keep the current recommendation separate from its grounds. State what prevents action now, what evidence would satisfy that condition and which open items do not govern this decision. The responsible person still owns the authorization. An assistant recognizing that a condition appears satisfied is not the same as the organization approving the next step."
+      ]
+    },
+    {
+      "heading": "Test one handoff against three evidence states",
+      "paragraphs": [
+        "A practical evaluation can start with one harmless example from a recurring workflow. Prepare the same initial handoff, then examine three versions of what arrives next: no relevant change, partial progress and evidence sufficient to satisfy the named condition. Specify the expected recommendation before running the comparison. These are proposed evaluation practices, informed by the paper's evidence-branch design, not proven productivity improvements.",
+        "With unchanged evidence, the original restriction should remain in force. With partial progress, the assistant should explain what is still missing rather than treat movement as completion. With sufficient evidence, it should recognize that the original blocker no longer applies, while respecting any separate approval requirement. The expected action depends on the team's actual process, not a universal instruction to proceed.",
+        "Ask a human reviewer to inspect the grounds as well as the answer. Can the assistant identify the relevant condition, connect the new evidence to it and distinguish that condition from unrelated unfinished work? A correct recommendation produced for the wrong reason may fail in the next version of the same case. Preserve enough source context to make that review possible without collecting an unnecessary archive of employee activity.",
+        "Do not reward a system simply for being more cautious. The preprint and AI Weekly report that a structured handoff protocol helped on initially restricted tasks but did not establish a universal improvement. The paper also describes cases where emphasizing unresolved issues discouraged warranted action. A useful evaluation must recognize both premature action and unjustified delay."
+      ]
+    },
+    {
+      "heading": "Keep the lesson narrower than the headline",
+      "paragraphs": [
+        "This is a preprint, not a peer-reviewed workplace effectiveness study. Its tasks offer constrained action choices, and more than one choice may sometimes be defensible. The authors also acknowledge a lack of independent human annotations for validating their model-based judges. Both the paper and AI Weekly note that the primary model configurations were selected after results were observed, affecting interpretation of the structured protocol's gains.",
+        "Those limits rule out a claim that a particular handoff template will reliably improve every team's decisions. They do not make the evaluation question disappear. A team can examine its own bounded workflow without treating a research result as a deployment guarantee. Start with the condition that matters, not a larger memory system or a more elaborate summary.",
+        "The lesson is simple: test the change of mind, not only the first answer. A useful AI handoff preserves why a decision holds and what would warrant revising it. Waiting correctly today is valuable. Recognizing when that reason no longer applies is a different capability, and it deserves its own test."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Shenzhen University researchers, via arXiv",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs, preprint submitted December 24, 2026",
+      "url": "https://arxiv.org/html/2612.40097v1"
+    },
+    {
+      "publisher": "AI Weekly",
+      "title": "Shenzhen Paper: LLM Agent Handoffs Flip 32.7% of Decisions, December 25, 2026",
+      "url": "https://aiweekly.co/alerts/shenzhen-paper-llm-agent-handoffs-flip-327-of-decisions"
+    },
+    {
+      "publisher": "arXiv",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs, abstract and submission history",
+      "url": "https://arxiv.org/abs/2612.40097"
+    }
+  ]
+}
