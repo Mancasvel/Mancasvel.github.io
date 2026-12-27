@@ -1,0 +1,67 @@
+{
+  "id": "ai-resume-permission-precedence",
+  "slug": "ai-resume-permission-precedence",
+  "language": "en",
+  "title": "Resuming an AI Task Should Not Restore an Old Permission Choice.",
+  "description": "Orca's December 24 release fixes a Codex recovery problem involving Ask mode. Teams should define which permission choice wins when current instructions meet a saved launch configuration.",
+  "topic": "Privacy and control in workplace AI",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "readingTime": "5 min read",
+  "heroKicker": "Preserve the work, honor the current boundary",
+  "sections": [
+    {
+      "heading": "Recovery can bring back more than the conversation",
+      "paragraphs": [
+        "Orca's December 24 release documents a fix to keep Codex in Ask mode when resuming or forking a chat. Its GitHub release notes specify the case: a chat previously saved with Auto should respect Ask during recovery. The linked implementation record explains that a recorded Auto argument could suppress an explicit Ask choice. This is a documented software correction, not a study of workplace AI reliability.",
+        "The public changelog and GitHub release corroborate the recovery behavior. Both belong to the same project, so they are not independent evaluations. The implementation record adds an important limit: the change covers explicit recovery preferences, not every permission change made inside an earlier session. It reports synthetic testing and says no live sessions were used. The correction should not be presented as a universal guarantee about restored agents.",
+        "My read: recovering useful work and recovering authority are different design decisions. A saved conversation helps an employee continue an assignment. A saved launch configuration may also contain choices about what the assistant can do. When those choices conflict with an explicit current instruction, the system needs a clear precedence rule. Continuity should not make an older permission choice quietly win."
+      ]
+    },
+    {
+      "heading": "A remembered preference is not always the current instruction",
+      "paragraphs": [
+        "Consider a hypothetical developer who used an automatic mode for a disposable experiment. Later, they return to the conversation to inspect its approach for a different task and explicitly select a mode that requires review. Keeping the history is useful. Replaying the old automatic setting against that selection is not. This is an illustration of the conflict, not an incident reported by Orca.",
+        "The problem is not that remembering settings is inherently wrong. A person may reasonably expect an unchanged session to reopen as it was. The difficult case arises when there is new, explicit intent. A restoration mechanism must distinguish preserving an untouched preference from overriding a deliberate choice made at recovery. Treating both as the same convenience feature can obscure who actually authorized the present behavior.",
+        "A team policy introduces another layer. A user's selection operates within the permissions the organization allows. A current request for less autonomy should not be displaced by stale launch arguments, while a request for more autonomy should not bypass an applicable team restriction. These are proposed design principles, not findings that the release proves for every configuration.",
+        "The practical question is therefore specific: which source of permission wins? A setting in the interface, a recorded command and a team rule may all be present. Naming them is not enough. The product must resolve their relationship into the behavior that actually runs. A reassuring label deserves verification at that boundary."
+      ]
+    },
+    {
+      "heading": "Make permission precedence part of the operating setup",
+      "paragraphs": [
+        "For an AI tool used on company work, ask the system owner to document how recovery handles a conflicting choice. Keep the explanation short enough for users to understand: what is retained automatically, what an explicit recovery selection replaces and which organizational restrictions remain binding. This is configuration guidance, not a reason to make every reopened conversation require a new approval meeting.",
+        "Inspect the executed configuration where the tool makes it available. The relevant evidence is the permission recipe used to launch the recovered work, not merely what the assistant says its mode is. Orca's implementation record describes changing generated command arguments to honor explicit Ask. That makes the execution boundary concrete without establishing that every restored session has been independently tested.",
+        "Use harmless examples before relying on recovery for consequential tasks. Compare reopening with no new selection against reopening with an explicitly more restrictive selection. Include a fork if the team uses that feature. Check that the expected setting is applied and that the applicable team policy still holds. These are suggested acceptance checks, not productivity benefits measured by the release.",
+        "Avoid building the check around confidential documents or production actions. The aim is to understand permission handling, not expose sensitive material to prove that a switch works. If the behavior is unclear, stop the test and involve the tool's responsible maintainer. Do not compensate by granting wider access or telling the assistant to ignore safeguards.",
+        "Give employees a usable route for reporting a mismatch. They should be able to describe the chosen mode, the recovery action and the observed behavior without exporting an entire private conversation. Investigators may need additional evidence, but it should be collected through the organization's approved process and limited to what the issue requires."
+      ]
+    },
+    {
+      "heading": "Convenient recovery needs a predictable authority model",
+      "paragraphs": [
+        "The cited release does not establish how frequently the previous behavior occurred, whether sensitive data were exposed or whether any organization suffered harm. There is no basis for inventing an incident or converting a code correction into a general failure rate. Its value is narrower: it reveals a real configuration conflict at a point where people expect continuity.",
+        "For teams, predictable recovery matters because an employee should not have to reconstruct every technical launch detail before continuing ordinary work. The system should make its current authority understandable and respect deliberate restrictions. That is a design objective, not a claim that this particular correction eliminates review effort.",
+        "The lesson is to preserve useful history without confusing it with present permission. Remembering how a task began can help someone resume it. Remembering an old automatic setting must not erase an explicit current choice to require review. A good recovery feature brings back the work while keeping the permission decision in the present."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Orca",
+      "title": "Orca v1.4.322: Move work between windows and reopen chats, December 24, 2026",
+      "url": "https://orca.dev/changelog/1-4-322"
+    },
+    {
+      "publisher": "stablyai/orca, GitHub",
+      "title": "Release v1.4.322: Cross-window dragging, reopen closed chats and Muse Code Support, December 24, 2026",
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.322"
+    },
+    {
+      "publisher": "stablyai/orca, GitHub implementation record",
+      "title": "Pull request 79447: Honor explicit Ask when recovering a recorded Auto launch, merged December 24, 2026",
+      "url": "https://github.com/stablyai/orca/pull/79447"
+    }
+  ]
+}
