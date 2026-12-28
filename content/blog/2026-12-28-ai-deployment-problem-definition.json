@@ -1,0 +1,62 @@
+{
+  "id": "ai-deployment-problem-definition",
+  "slug": "ai-deployment-problem-definition",
+  "language": "en",
+  "title": "Before Building an AI Prototype, Agree on the Problem It Must Solve.",
+  "description": "Saudi Arabia's new Forward Deployed Engineers program connects technical development with business needs. For teams, the useful lesson is to define the operational problem before a prototype defines it for them.",
+  "topic": "AI-assisted work and intelligent team management",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "readingTime": "5 min read",
+  "heroKicker": "Start with the work, not the demonstration",
+  "sections": [
+    {
+      "heading": "A new program puts business needs beside technical skills",
+      "paragraphs": [
+        "On December 27, Saudi Arabia's Ministry of Communications and Information Technology announced a Forward Deployed Engineers program through the Saudi Digital Academy. The ministry's website and the Saudi Press Agency both describe training for Saudi technology professionals already in employment, aimed at developing and implementing AI solutions in business environments. This is a program announcement, not evidence that its participants have improved workplace productivity.",
+        "Both sources say the program is scheduled to begin on January 10, 2027, with six weeks of specialized training and four hours of training per day. Its stated content includes analyzing business needs, identifying AI opportunities, redesigning operational processes, developing prototypes and preparing pilot implementation plans with success measures. Real-world projects drawn from participants' workplaces are part of the announced approach.",
+        "The two institutional accounts corroborate those details, but describe the same announcement rather than independent evaluations. Their productivity and innovation language expresses intended benefits. My read: the useful management lesson is the order of the work. An AI prototype should answer an agreed operational problem, not become the object around which a team retrofits its priorities."
+      ]
+    },
+    {
+      "heading": "A convincing demonstration can answer the wrong question",
+      "paragraphs": [
+        "Consider a hypothetical operations team receiving requests that often need clarification. A developer proposes an assistant that summarizes each incoming message. The demonstration is attractive: a long request becomes a short, readable brief. But the operations manager's problem may be missing information, not excessive reading. A summary can describe an incomplete request without making it ready to handle. This is an illustration, not an outcome reported by the program.",
+        "Different colleagues may be using the same word, efficiency, for different objectives. The developer means faster preparation. The manager means fewer requests returned to senders. A service owner means a more predictable response. None is necessarily wrong, but they are not interchangeable. Unless the team resolves that difference, an impressive technical result can leave the original bottleneck untouched.",
+        "Define the problem in terms of the work that cannot proceed. In this example, the useful statement might be: requests reach operations without the information needed to assign them correctly. That statement leaves room for several responses, including a clearer intake form, better instructions or an AI-supported clarification step. It does not assume that generating a summary is the required solution.",
+        "This is not an argument against prototypes. Building something small can expose misunderstandings that a discussion misses. The distinction is between a prototype used to investigate a problem and one treated as proof that the problem has already been solved. Keep the demonstration subordinate to the question."
+      ]
+    },
+    {
+      "heading": "Give technical and business colleagues one problem brief",
+      "paragraphs": [
+        "Before development, write a short shared brief describing the affected task, the obstacle, the people who encounter it and the observable change the team wants. Include a concrete example that the relevant colleagues recognize. These are proposed practices, not requirements established by the Saudi announcement. The purpose is to make disagreement visible while changing direction is still inexpensive.",
+        "Ask the business colleague to explain what makes the example usable for the next step. Ask the technical colleague to explain which part the proposed system can actually change. If the assistant can detect missing information but cannot obtain it, that limitation belongs in the brief. Otherwise, the team may confuse identifying a problem with resolving it.",
+        "Record what is outside the assignment. An intake assistant might help establish whether required information is present without determining whether a supplier is suitable. A drafting tool might improve a response without deciding the organization's commercial position. Explicit exclusions keep a narrow experiment from acquiring responsibilities simply because the interface can produce an answer.",
+        "Then choose the smallest useful artifact. It might be a prototype, but it could first be an improved template tested on harmless examples. Compare the proposed AI intervention with a plausible process change. The question is not whether AI can perform something interesting. It is whether that capability addresses the obstacle better than the available alternatives."
+      ]
+    },
+    {
+      "heading": "Review operational fit, not just technical completion",
+      "paragraphs": [
+        "When reviewing a prototype, return to the original example before inspecting its polish. Can the intended recipient now perform the next step? What information still needs to be supplied, and who supplies it? Does the proposed workflow create another task for someone else? These questions examine fit with the work, not a general score for the model's intelligence.",
+        "Keep technical performance and operational usefulness distinct. A tool can summarize accurately while failing to make requests assignable. It can also address the right problem while remaining too unreliable for use. Both dimensions matter. Do not let success on one substitute for a judgment about the other.",
+        "The announced program brings business analysis, process redesign, prototypes and pilot planning into one training approach. It does not yet establish which methods will work best or what returns participants will achieve. Teams can borrow the underlying discipline without treating the announcement as a deployment guarantee.",
+        "The practical lesson is to agree on the obstacle before choosing the intervention. Give technical and business colleagues a problem they can both recognize, then use the prototype to examine a proposed response. A useful AI project begins when the team can explain what should become easier in the work, even before there is anything impressive to show."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Ministry of Communications and Information Technology, Saudi Arabia",
+      "title": "Latest MCIT News: MCIT Launches Saudi Arabia's First Forward Deployed Engineers Program for AI Solutions, December 27, 2026",
+      "url": "https://mcit.gov.sa/en"
+    },
+    {
+      "publisher": "Saudi Press Agency",
+      "title": "MCIT Launches Saudi Arabia's First Forward Deployed Engineers Program for AI Solutions, December 27, 2026",
+      "url": "https://www.spa.gov.sa/en/N2766104"
+    }
+  ]
+}
