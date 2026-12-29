@@ -1,0 +1,71 @@
+{
+  "id": "ai-memory-temporary-context",
+  "slug": "ai-memory-temporary-context",
+  "language": "en",
+  "title": "A Temporary Work Constraint Should Not Become a Permanent AI Memory.",
+  "description": "South Korea's new AI-agent privacy guidance distinguishes temporary task memory from lasting personalization. Teams should decide which workplace context deserves to survive the assignment.",
+  "topic": "Emerging workplace AI and purposeful memory design",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "readingTime": "5 min read",
+  "heroKicker": "Remember the useful context, not every exception",
+  "sections": [
+    {
+      "heading": "New guidance separates remembering from retaining everything",
+      "paragraphs": [
+        "On December 28, South Korea's Personal Information Protection Commission released its Guide to Personal Information Processing by Agentic AI. The commission's announcement and The Next Web's reporting describe guidance applying the existing Personal Information Protection Act, not a new set of statutory obligations. It addresses organizations developing or using agents that process personal information, including the information those agents remember for later work.",
+        "The guide distinguishes temporary memory needed for a current conversation or task from long-term memory reused for personalization. It recommends defining the information retained, its purpose and its retention period. It also distinguishes retaining conversation history from storing information extracted or inferred from that history as long-term memory. Unite.AI's accompanying account corroborates these distinctions, although its article is AI-generated and editorially reviewed, not an independent technical evaluation.",
+        "The official guide listing is dated December 28. The announcement page has an earlier administrative posting date, but its text explicitly identifies the December 28 release. These sources establish a timely regulatory development, not measured productivity benefits. My read: the useful workplace question is which context should survive an assignment. An assistant remembering more is not automatically an assistant remembering appropriately."
+      ]
+    },
+    {
+      "heading": "An exception is not a stable fact about a colleague",
+      "paragraphs": [
+        "Consider a hypothetical project coordinator asking an assistant to prepare a workshop. One colleague cannot attend morning sessions that week because of a temporary scheduling conflict. Remembering that constraint while arranging the workshop is useful. Treating it as an enduring preference against morning meetings would be a different use of the information. This is an illustration, not an incident reported by the commission.",
+        "The distinction becomes harder when software turns conversational wording into a compact profile. A dated statement about availability can lose its date. A request for a simpler briefing during a busy launch can become an assumption about someone's general communication needs. The original statement may be accurate while the reusable interpretation is not. The problem is the scope of the inference, not simply a missing detail.",
+        "Useful personalization still has a place. A colleague may deliberately choose a preferred document format or language for recurring assistance. The team should distinguish that continuing choice from an accommodation made for one task. Persistence needs a reason beyond the fact that the information once helped generate an answer.",
+        "This matters for coordination because an assistant's remembered assumptions can shape later drafts and suggestions without being repeated in the visible request. A coordinator may inspect the new meeting proposal without knowing which old constraint influenced it. That is a possible design risk, not evidence that every memory-enabled tool behaves this way."
+      ]
+    },
+    {
+      "heading": "Give reusable context an explicit scope",
+      "paragraphs": [
+        "For a bounded workplace trial, divide context into information needed for the current assignment and information intentionally reusable across assignments. Start with ordinary, non-sensitive examples. For each proposed reusable item, ask what future task needs it, whether the person supplied it as a continuing preference and what would make it outdated. These are proposed operating practices, not universal legal requirements from the guide.",
+        "Keep a temporary constraint tied to the task or period that gives it meaning. In the workshop example, the relevant context is morning unavailability for that particular week, not a general dislike of morning work. If the product cannot represent that scope reliably, do not promote the constraint into lasting personalization. Keep it in the current task's materials instead.",
+        "Separate a person's own statement from an assistant's interpretation. The guide recommends distinguishing generated or inferred personal information from information directly provided by the user, with opportunities to inspect and correct it. A workplace implementation can use that principle without building elaborate employee profiles. Sometimes the better choice is not to store an inference at all.",
+        "Explain the controls in terms people can recognize. Keeping a conversation available, using a remembered preference in later tasks and using information for model training are different questions. The guide treats these uses separately; neither one convenient switch nor a broad promise to remember should substitute for understanding the actual product settings. The organization's responsible privacy and technical colleagues should assess applicable obligations and implementation limits.",
+        "Test the boundary with a harmless fictional case. Supply a temporary constraint for one assignment, then start an unrelated assignment after that constraint would have ended. Check whether the assistant imports it into the new proposal and whether a reviewer can identify the context used. This is an acceptance check for the chosen setup, not a benchmark that establishes general reliability."
+      ]
+    },
+    {
+      "heading": "Judge memory by appropriate reuse",
+      "paragraphs": [
+        "Do not make memory volume a success measure. Review whether retained context is relevant to the later task, accurately scoped and understandable to the person affected. A deliberately remembered preference can be helpful. An irrelevant temporary exception should not earn credit merely because the assistant recalled it correctly.",
+        "The guidance does not show that these practices reduce meetings, improve delivery time or eliminate privacy failures. Nor does South Korea's framework automatically determine obligations in another jurisdiction. The narrower lesson is practical: define continuing context deliberately, rather than letting yesterday's useful detail become tomorrow's unexamined assumption. A workplace assistant should remember what remains useful for the work, not turn every exception into a lasting description of a person."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources. It is not legal advice.",
+  "sources": [
+    {
+      "publisher": "Personal Information Protection Commission, South Korea",
+      "title": "Guide to Personal Information Processing by Agentic AI, official guide listing and attached Korean-language guide, December 28, 2026",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030020&nttId=12765"
+    },
+    {
+      "publisher": "The Next Web",
+      "title": "A click on 'approve' won't shield AI agent firms, South Korea says, December 28, 2026",
+      "url": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval"
+    },
+    {
+      "publisher": "Personal Information Protection Commission, South Korea",
+      "title": "Announcement of the Agentic AI Personal Information Processing Guide, text identifying the December 28, 2026 release",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762"
+    },
+    {
+      "publisher": "Unite.AI, AI-generated reporting reviewed by its editorial team",
+      "title": "South Korea's PIPC Issues Privacy Guidance for Agentic AI, accompanying coverage of the December 28 release",
+      "url": "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/"
+    }
+  ]
+}
