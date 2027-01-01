@@ -1,0 +1,62 @@
+{
+  "id": "experiment-data-horizon",
+  "slug": "experiment-data-horizon",
+  "language": "en",
+  "title": "Your Experiment Needs a Data Horizon, Not Just an End Date.",
+  "description": "Layers' new experiment run limits connect test duration with analytics retention. Teams should plan when evidence will be reviewed, not just how long an experiment will run.",
+  "topic": "Thoughtful team metrics and experiment design",
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "readingTime": "5 min read",
+  "heroKicker": "Schedule the evidence, not only the test",
+  "sections": [
+    {
+      "heading": "A new run limit makes the evidence window explicit",
+      "paragraphs": [
+        "On December 30, Layers announced new reporting and run limits for its sort order experiments. Its release notes and product documentation describe a maximum duration of 30 days, or half the store's analytics retention period when that is shorter. A running or paused experiment completes automatically at that limit. The stated purpose is to keep results tied to data the store still retains.",
+        "The same sources describe an Explore tab for examining results by dimensions including entry device, first collection, entry surface, exposure day and test group. Users can export rows or save a report without changing the standard control-versus-challenger comparison. These are documented product capabilities, not independently measured improvements in team productivity. Both accounts come from Layers and should be understood as one vendor's description.",
+        "My read: the important management idea is the relationship between a test's schedule and the lifespan of its evidence. An experiment does not become reviewable merely because it has an end date. The team also needs to know when it will examine the results, which underlying records will remain available and what questions those records can still answer."
+      ]
+    },
+    {
+      "heading": "The experiment clock and the evidence clock are different",
+      "paragraphs": [
+        "Consider a hypothetical operations team testing a different way to route incoming requests. It plans a month-long trial, then postpones the review because another project becomes urgent. Meanwhile, the reporting system's ordinary retention policy removes some early records. A summary may still show an apparent improvement, but the team cannot inspect the original cases needed to understand it. This is an illustration, not an incident reported by Layers.",
+        "Two clocks were running. One measured the trial's duration. The other measured how long its evidence would remain accessible. Pausing the work or moving the review meeting did not necessarily pause the second clock. Layers' release makes that distinction tangible by applying its maximum duration to paused as well as running experiments.",
+        "The problem is not limited to missing rows. A reviewer may need to distinguish different request types, check an unusual case or understand whether an apparent change reflects a different workload. A retained total can support some questions while being insufficient for others. Evidence availability should therefore be defined against the intended review, not against the mere existence of a dashboard.",
+        "That does not mean retaining everything indefinitely. Longer retention can bring additional cost and privacy obligations. The first response should be to narrow the experiment and schedule a timely review, not automatically widen the organization's data collection."
+      ]
+    },
+    {
+      "heading": "Put the review inside the available evidence window",
+      "paragraphs": [
+        "Before launching a bounded workplace experiment, write down the decision it will inform, the observations needed and the date when those observations stop being available. Then choose the trial and review dates together. These are proposed operating practices, not universal requirements established by the Layers release. The product's particular duration rule is not a formula every team should copy.",
+        "Ask the responsible system owner what retention means in the actual setup. Raw records, aggregates and saved reports may have different lifespans. An export may preserve selected rows without preserving every definition or relationship needed to interpret them. Do not assume that clicking Save creates a permanent, complete evidence package. Verify the relevant behavior before making the experiment depend on it.",
+        "Keep the intended comparison stable. Name what is changing, what stays unchanged and which result will guide the decision. Exploratory breakdowns can help explain a result, but they should not quietly replace the original comparison with whichever subgroup looks most favorable. Layers' distinction between its standard results comparison and the Explore report offers a useful separation between the main question and follow-up investigation.",
+        "Assign a reviewer and a fallback date before the trial begins. If the review must move, check the evidence window before accepting the new date. A smaller, timely review can be more useful than an elaborate presentation prepared after important context has disappeared. The point is to make postponement an informed choice, not an invisible change to what the team can establish.",
+        "If a bounded export is necessary and permitted, preserve only the information the review requires through approved storage. Include the relevant metric definitions and experiment settings. Avoid turning a temporary operational trial into a separate archive of employee activity. Evidence discipline and data minimization should support each other."
+      ]
+    },
+    {
+      "heading": "An automatic ending still needs a human interpretation",
+      "paragraphs": [
+        "A run limit answers how long an experiment may continue. It does not, by itself, establish that the test produced enough evidence, that the comparison was appropriate or that a change should be adopted. The Layers announcement does not report productivity gains or prove a general method for workplace experimentation. Its contribution is a concrete constraint connecting duration with retained data.",
+        "At review, separate what the available evidence supports from what remains unknown. If key records are unavailable, state which conclusions that limits. Do not fill the gap with confidence or treat a polished report as a substitute for the comparison the team intended to make. A further trial may be appropriate, but it should begin with a corrected evidence plan.",
+        "The lesson is to schedule the evidence as deliberately as the work. Set an end date, but also give the team a realistic opportunity to inspect what happened before its supporting context expires. An experiment is useful when it can inform a decision, not simply when it has finished running."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Layers",
+      "title": "Experiment Reporting and Run Limits, release announcement, December 30, 2026",
+      "url": "https://www.uselayers.com/changelog/experiment-reporting-and-run-limits"
+    },
+    {
+      "publisher": "Layers Documentation",
+      "title": "Run a sort order A/B test experiment: Schedule and Explore experiment data",
+      "url": "https://docs.uselayers.com/help/sort-orders/experiments"
+    }
+  ]
+}
