@@ -1,0 +1,62 @@
+{
+  "id": "bulk-planning-change-scope",
+  "slug": "bulk-planning-change-scope",
+  "language": "en",
+  "title": "A Bulk Update Should Apply a Decision, Not Define Its Scope.",
+  "description": "Plane's new bulk editing of custom properties makes planning changes easier to apply. Teams still need to decide which work belongs in the change and which exceptions should remain.",
+  "topic": "Workflow coordination and decision visibility",
+  "published": "2027-01-02",
+  "updated": "2027-01-02",
+  "readingTime": "5 min read",
+  "heroKicker": "Decide the scope before changing the records",
+  "sections": [
+    {
+      "heading": "A small release exposes a larger planning question",
+      "paragraphs": [
+        "On December 31, Plane announced bulk editing of custom properties across work items. Its release notes and product documentation describe setting values for fields including text, numbers, URLs, dropdowns, booleans, dates, members and releases across a selection. A review dialog presents the properties and their new values before confirmation. Mandatory custom properties cannot be cleared through the operation.",
+        "These are documented product capabilities, not independently measured productivity gains. Both sources come from Plane. The release gives a straightforward planning example: updating a Target quarter property across affected work items in one edit rather than changing each item separately. The useful development is the ability to apply a shared change without repeating the same administrative action.",
+        "My read: easier execution makes the selection decision more important, not less. A bulk update should implement a decision whose scope is already understood. It should not let whichever records happen to be selected become the definition of what the team has decided. The difference is small in the interface and substantial in the work."
+      ]
+    },
+    {
+      "heading": "Matching records are not necessarily matching commitments",
+      "paragraphs": [
+        "Consider a hypothetical product team postponing a launch. Several work items carry the same target quarter. Some support the launch itself. Others cover an existing customer commitment or preparatory work that remains useful on the original schedule. Selecting everything with that quarter and assigning a new one would be convenient, but it would also extend the postponement beyond its intended meaning. This is an illustration, not an incident reported by Plane.",
+        "The shared field identifies a group of records. It does not establish that every record belongs to the same management decision. A date can represent an internal planning assumption in one item and a commitment to another team in the next. A release label can connect tasks that need different treatment when the release changes. Similar metadata are evidence to inspect, not sufficient authority to move everything together.",
+        "The opposite problem also matters. Relevant work may sit outside the obvious filter because a field is missing or outdated. A technically correct bulk edit can therefore include unrelated items while leaving affected ones untouched. The operation can succeed exactly as requested without faithfully expressing the intended change.",
+        "This is why a tidy board is not the objective. Consistency is useful when the records describe a shared reality. It becomes misleading when a common value erases legitimate differences. Teams should preserve exceptions that still have a reason, rather than treat uniformity as proof that planning is complete."
+      ]
+    },
+    {
+      "heading": "Write the change before building the selection",
+      "paragraphs": [
+        "Before a consequential bulk planning edit, write a brief change statement: what is changing, why, which work it covers and what stays unchanged. Name the person responsible for the decision. These are proposed operating practices, not requirements established by Plane's release. For an ordinary low-risk correction, the statement can be a sentence in the existing project update, not a new approval process.",
+        "In the launch example, the scope might be unfinished launch-dependent work, excluding existing customer obligations and preparation that remains scheduled. That statement gives the editor a basis for checking the selection. A filter is then a tool for finding candidates, not a substitute for the decision. Inspect ambiguous items with the colleague who understands their commitment before treating them as part of the group.",
+        "Distinguish the property change from its operational consequences. Moving a target quarter does not necessarily move a due date, notify a customer or resolve a dependency. Do not assume that changing one visible value updates every promise associated with the work. Identify any separate follow-up that the decision requires and assign it through the team's normal workflow.",
+        "Use the review step to check the proposed values, but also check the selected work. Plane's two sources describe reviewing property values before saving. That is useful protection against an unintended edit. It cannot determine whether the organization chose the right items. The software can help apply the change; the team still supplies its meaning.",
+        "After confirmation, keep a concise explanation beside the shared plan. Colleagues returning asynchronously should be able to understand why their work moved without reconstructing a planning conversation. Record the important exclusions too, so an unchanged item is not mistaken for an oversight and corrected into the wrong group later."
+      ]
+    },
+    {
+      "heading": "Look for faithful implementation, not maximum uniformity",
+      "paragraphs": [
+        "Review the result against the change statement. Did the intended work receive the new value? Did the agreed exceptions remain? Are the necessary downstream commitments still coherent? These questions test whether the records now express the decision, not whether the editor changed the largest possible number of items.",
+        "The cited release does not establish how much time teams save or how often bulk updates cause planning mistakes. There is no basis for turning this feature into a general productivity claim. Its narrower value is clear: repeated property edits can be handled together, with a visible confirmation step.",
+        "The management lesson is equally bounded. Decide the scope, apply the change and explain the exceptions. A bulk operation is a good servant of an explicit decision. It is a poor way to discover, after the fact, what the team has accidentally committed to changing."
+      ]
+    }
+  ],
+  "disclaimer": "This article is for general information and reflects an analysis of the cited sources.",
+  "sources": [
+    {
+      "publisher": "Plane",
+      "title": "Bulk edit custom properties, work item progress, and more, release announcement, December 31, 2026",
+      "url": "https://plane.so/changelog/26-12-31-bulk-edit-custom-properties-work-item-progress-and-more--dec-31-2026"
+    },
+    {
+      "publisher": "Plane Documentation",
+      "title": "Bulk update multiple work items to save time: Set custom property values and review changes",
+      "url": "https://docs.plane.so/core-concepts/issues/bulk-ops"
+    }
+  ]
+}
